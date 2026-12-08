@@ -26,3 +26,34 @@ itself: you cannot push to it.
 
 Draft. The dev container was test-built on Nov 16, 2026, and all four agent CLIs installed.
 `requirements.txt` was added on Nov 18 and test-installed on Python 3.12. Still to add: R.
+
+## Moore et al. 2025 Figure 3 reproduction
+
+The Figure 3 workflow is kept separate from the authors' checkout so it never writes into their
+`Figures/` directory. The author repository is already present locally; `scripts/get_data.sh`
+reuses it, or clones it into the ignored `external/` directory only if the required inputs are
+missing. Override its location with `MOORE_REPO=/path/to/2024_ngolab_cfRNA`.
+
+From the project root, run:
+
+```bash
+bash scripts/get_data.sh
+Rscript scripts/fig3_deconvolution.R
+```
+
+The script uses the authors' cf-normalization and TMM functions, selects the 29 CEDAR PDAC
+biomarkers by Wilcoxon rank-sum test (FDR <= 0.05 after variance filtering), and runs seeded
+per-sample nu-SVR deconvolution. It reads the HPA atlas directly from
+`Analysis_Scripts/Tissue_RNA_Atlas.csv.gz`, avoiding the incorrect relative atlas path in the
+authors' `main_script.R`. Requested `log1p()` counts and a linear SVM kernel are used; the authors'
+deconvolution code misspells `kernel` as `kernal`, which otherwise leaves e1071's radial default
+in effect.
+
+Outputs are `figures/fig3a.{png,pdf}`, `figures/fig3b.{png,pdf}`, and reproducibility artifacts
+under `results/` (DE genes, normalized matrix, proportions, coefficient matrices, comparison, and
+`sessionInfo.txt`). `notebooks/reproduction.ipynb` displays the saved outputs with a Python 3
+kernel and can be run top-to-bottom without rerunning the R analysis. The notebook and report
+include the differences from the authors' published Figure 3.
+
+`data/`, `external/`, and the separately cloned `moore2025/` repository are gitignored. The
+authors' existing figure files were backed up to `external/author_Figures_backup/`.
