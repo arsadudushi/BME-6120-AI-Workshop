@@ -13,7 +13,7 @@ has_inputs() {
 
 if [[ -z "$repo_path" ]]; then
   for candidate in \
-    "$repo_root/moore2025/2024_ngolab_cfRNA" \
+    "$repo_root/moore2025_extended_analysis/2024_ngolab_cfRNA" \
     "$repo_root/external/2024_ngolab_cfRNA"; do
     if has_inputs "$candidate"; then
       repo_path="$candidate"

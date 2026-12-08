@@ -55,8 +55,9 @@ under `results/` (DE genes, normalized matrix, proportions, coefficient matrices
 kernel and can be run top-to-bottom without rerunning the R analysis. The notebook and report
 include the differences from the authors' published Figure 3.
 
-`data/`, `external/`, and the separately cloned `moore2025/` repository are gitignored. The
-authors' existing figure files were backed up to `external/author_Figures_backup/`.
+`data/` and `external/` are gitignored. The Moore analysis files are tracked under
+`moore2025_extended_analysis/`. The authors' existing figure files were backed up to
+`external/author_Figures_backup/`.
 
 ## Moore et al. 2025 Figure 4 reproduction
 
