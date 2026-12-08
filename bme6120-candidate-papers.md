@@ -315,7 +315,7 @@ I cloned the repo on Nov 16, 2026 and read it, but ran nothing. The metadata mat
 **Commands**
 
 ```bash
-mkdir -p moore2025 && cd moore2025
+mkdir -p moore2025_extended_analysis && cd moore2025_extended_analysis
 git clone --depth 1 https://github.com/ohsu-cedar-comp-hub/2024_ngolab_cfRNA.git
 cd 2024_ngolab_cfRNA
 du -sh --exclude=.git .

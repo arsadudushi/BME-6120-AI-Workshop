@@ -1,0 +1,9 @@
+variable,test,n,effect_size,p_value,q_value
+Group,Cramer's V permutation (999 shuffles),248,0.20937960000620687,0.002,0.005333333333333333
+Cohort,Cramer's V permutation (999 shuffles),248,0.6257163314688999,0.001,0.004
+Age.at.Collection,Cramer's V permutation (999 shuffles),248,0.15204713580041213,0.281,0.281
+Stage,Cramer's V permutation (999 shuffles),54,0.4098914487050517,0.005,0.01
+Grade,Cramer's V permutation (999 shuffles),79,0.4889324507751688,0.001,0.004
+Met_Site,Cramer's V permutation (999 shuffles),51,0.44192599532413596,0.197,0.22514285714285714
+Outcome..NED..AWD..DOD,Cramer's V permutation (999 shuffles),247,0.17944603838107873,0.096,0.128
+CA19_9,Kruskal-Wallis,212,,0.014127408240235763,0.022603853184377222
