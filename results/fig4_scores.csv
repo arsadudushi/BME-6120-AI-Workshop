@@ -1,0 +1,1821 @@
+"Seed","Experiment","Sample","Group","Age_bin","Fold","PDAC_score"
+1,"PDAC vs Benign","PCX1","Benign","66-75",4,0.86
+1,"PDAC vs Benign","PCX2","PDAC","76 or older",9,0.844
+1,"PDAC vs Benign","PCX4","PDAC","76 or older",10,0.808
+1,"PDAC vs Benign","PCX5","PDAC","56-65",6,0.748
+1,"PDAC vs Benign","PCX6","Benign","66-75",9,0.28
+1,"PDAC vs Benign","PCX7","Benign","46-55",1,0.336
+1,"PDAC vs Benign","PCX10","Benign","66-75",4,0.54
+1,"PDAC vs Benign","PCX14","PDAC","66-75",4,0.536
+1,"PDAC vs Benign","PCX18","PDAC","66-75",2,0.256
+1,"PDAC vs Benign","PCX26","Benign","36-45",3,0.076
+1,"PDAC vs Benign","PCX28","Benign","35 or younger",3,0.024
+1,"PDAC vs Benign","PCX29","Benign","66-75",4,0.02
+1,"PDAC vs Benign","PCX31","Benign","66-75",8,0.28
+1,"PDAC vs Benign","PCX32","PDAC","66-75",3,0.636
+1,"PDAC vs Benign","PCX34","PDAC","56-65",6,0.252
+1,"PDAC vs Benign","PCX37","Benign","36-45",3,0.024
+1,"PDAC vs Benign","PCX38","Benign","46-55",1,0.084
+1,"PDAC vs Benign","PCX39","Benign","66-75",7,0.048
+1,"PDAC vs Benign","PCX41","Benign","66-75",10,0.024
+1,"PDAC vs Benign","PCX43","Benign","46-55",7,0.504
+1,"PDAC vs Benign","PCX49","Benign","35 or younger",9,0.008
+1,"PDAC vs Benign","PCX50","Benign","66-75",5,0.088
+1,"PDAC vs Benign","PCX51","Benign","35 or younger",8,0.04
+1,"PDAC vs Benign","PCX59","Benign","66-75",5,0.364
+1,"PDAC vs Benign","PCX60","Benign","36-45",5,0.04
+1,"PDAC vs Benign","PCX64","Benign","76 or older",5,0.332
+1,"PDAC vs Benign","PCX65","Benign","46-55",2,0.02
+1,"PDAC vs Benign","PCX66","Benign","66-75",2,0
+1,"PDAC vs Benign","PCX68","Benign","35 or younger",8,0.08
+1,"PDAC vs Benign","PCX70","Benign","66-75",2,0.204
+1,"PDAC vs Benign","PCX72","PDAC","76 or older",8,0.624
+1,"PDAC vs Benign","PCX73","Benign","56-65",7,0.12
+1,"PDAC vs Benign","PCX74","PDAC","66-75",5,0.908
+1,"PDAC vs Benign","PCX77","Benign","56-65",2,0.428
+1,"PDAC vs Benign","PCX79","Benign","66-75",5,0.22
+1,"PDAC vs Benign","PCX81","Benign","36-45",6,0.064
+1,"PDAC vs Benign","PCX84","Benign","66-75",10,0.184
+1,"PDAC vs Benign","PCX85","Benign","36-45",3,0.156
+1,"PDAC vs Benign","PCX87","Benign","46-55",6,0.056
+1,"PDAC vs Benign","PCX88","PDAC","66-75",1,0.772
+1,"PDAC vs Benign","PCX89","Benign","35 or younger",10,0.204
+1,"PDAC vs Benign","PCX90","Benign","46-55",1,0.236
+1,"PDAC vs Benign","PCX92","Benign","36-45",9,0.26
+1,"PDAC vs Benign","PCX94","Benign","46-55",4,0.108
+1,"PDAC vs Benign","PCX95","Benign","36-45",8,0.168
+1,"PDAC vs Benign","PCX96","Benign","36-45",4,0.052
+1,"PDAC vs Benign","PCX97","Benign","46-55",9,0.132
+1,"PDAC vs Benign","PCX101","PDAC","46-55",3,0.584
+1,"PDAC vs Benign","PCX105","Benign","66-75",7,0.468
+1,"PDAC vs Benign","PCX106","PDAC","66-75",10,0.82
+1,"PDAC vs Benign","PCX107","Benign","56-65",1,0.124
+1,"PDAC vs Benign","PCX110","Benign","66-75",6,0.148
+1,"PDAC vs Benign","PCX113","Benign","56-65",6,0.18
+1,"PDAC vs Benign","PCX115","Benign","56-65",2,0.232
+1,"PDAC vs Benign","PCX116","Benign","56-65",3,0.2
+1,"PDAC vs Benign","PCX118","PDAC","66-75",8,0.54
+1,"PDAC vs Benign","PCX121","PDAC","56-65",2,0.496
+1,"PDAC vs Benign","PCX124","Benign","76 or older",1,0.028
+1,"PDAC vs Benign","PCX131","PDAC","66-75",4,0.652
+1,"PDAC vs Benign","PCX136","Benign","56-65",10,0.592
+1,"PDAC vs Benign","PCX140","Benign","46-55",6,0.164
+1,"PDAC vs Benign","PCX145","PDAC","76 or older",9,0.684
+1,"PDAC vs Benign","PCX146","PDAC","66-75",1,0.816
+1,"PDAC vs Benign","PCX147","PDAC","76 or older",7,0.752
+1,"PDAC vs Benign","PCX151","Benign","66-75",8,0.028
+1,"PDAC vs Benign","PCX152","PDAC","66-75",7,0.392
+1,"PDAC vs Benign","PCX154","PDAC","56-65",5,0.796
+1,"PDAC vs Benign","PCX155","Benign","36-45",7,0.076
+2,"PDAC vs Benign","PCX1","Benign","66-75",1,0.848
+2,"PDAC vs Benign","PCX2","PDAC","76 or older",1,0.876
+2,"PDAC vs Benign","PCX4","PDAC","76 or older",8,0.772
+2,"PDAC vs Benign","PCX5","PDAC","56-65",8,0.656
+2,"PDAC vs Benign","PCX6","Benign","66-75",5,0.304
+2,"PDAC vs Benign","PCX7","Benign","46-55",6,0.32
+2,"PDAC vs Benign","PCX10","Benign","66-75",6,0.512
+2,"PDAC vs Benign","PCX14","PDAC","66-75",4,0.568
+2,"PDAC vs Benign","PCX18","PDAC","66-75",3,0.34
+2,"PDAC vs Benign","PCX26","Benign","36-45",2,0.048
+2,"PDAC vs Benign","PCX28","Benign","35 or younger",8,0.028
+2,"PDAC vs Benign","PCX29","Benign","66-75",7,0.036
+2,"PDAC vs Benign","PCX31","Benign","66-75",9,0.34
+2,"PDAC vs Benign","PCX32","PDAC","66-75",4,0.58
+2,"PDAC vs Benign","PCX34","PDAC","56-65",5,0.316
+2,"PDAC vs Benign","PCX37","Benign","36-45",2,0.016
+2,"PDAC vs Benign","PCX38","Benign","46-55",2,0.068
+2,"PDAC vs Benign","PCX39","Benign","66-75",1,0.052
+2,"PDAC vs Benign","PCX41","Benign","66-75",1,0.004
+2,"PDAC vs Benign","PCX43","Benign","46-55",3,0.412
+2,"PDAC vs Benign","PCX49","Benign","35 or younger",6,0.02
+2,"PDAC vs Benign","PCX50","Benign","66-75",4,0.14
+2,"PDAC vs Benign","PCX51","Benign","35 or younger",3,0.036
+2,"PDAC vs Benign","PCX59","Benign","66-75",7,0.452
+2,"PDAC vs Benign","PCX60","Benign","36-45",7,0.044
+2,"PDAC vs Benign","PCX64","Benign","76 or older",2,0.336
+2,"PDAC vs Benign","PCX65","Benign","46-55",9,0.02
+2,"PDAC vs Benign","PCX66","Benign","66-75",5,0
+2,"PDAC vs Benign","PCX68","Benign","35 or younger",4,0.088
+2,"PDAC vs Benign","PCX70","Benign","66-75",8,0.22
+2,"PDAC vs Benign","PCX72","PDAC","76 or older",2,0.628
+2,"PDAC vs Benign","PCX73","Benign","56-65",5,0.108
+2,"PDAC vs Benign","PCX74","PDAC","66-75",2,0.9
+2,"PDAC vs Benign","PCX77","Benign","56-65",1,0.508
+2,"PDAC vs Benign","PCX79","Benign","66-75",4,0.232
+2,"PDAC vs Benign","PCX81","Benign","36-45",3,0.068
+2,"PDAC vs Benign","PCX84","Benign","66-75",8,0.224
+2,"PDAC vs Benign","PCX85","Benign","36-45",3,0.192
+2,"PDAC vs Benign","PCX87","Benign","46-55",3,0.068
+2,"PDAC vs Benign","PCX88","PDAC","66-75",5,0.756
+2,"PDAC vs Benign","PCX89","Benign","35 or younger",8,0.188
+2,"PDAC vs Benign","PCX90","Benign","46-55",5,0.268
+2,"PDAC vs Benign","PCX92","Benign","36-45",6,0.248
+2,"PDAC vs Benign","PCX94","Benign","46-55",4,0.092
+2,"PDAC vs Benign","PCX95","Benign","36-45",4,0.124
+2,"PDAC vs Benign","PCX96","Benign","36-45",10,0.048
+2,"PDAC vs Benign","PCX97","Benign","46-55",10,0.092
+2,"PDAC vs Benign","PCX101","PDAC","46-55",6,0.56
+2,"PDAC vs Benign","PCX105","Benign","66-75",2,0.536
+2,"PDAC vs Benign","PCX106","PDAC","66-75",7,0.876
+2,"PDAC vs Benign","PCX107","Benign","56-65",9,0.144
+2,"PDAC vs Benign","PCX110","Benign","66-75",6,0.112
+2,"PDAC vs Benign","PCX113","Benign","56-65",8,0.24
+2,"PDAC vs Benign","PCX115","Benign","56-65",7,0.288
+2,"PDAC vs Benign","PCX116","Benign","56-65",10,0.2
+2,"PDAC vs Benign","PCX118","PDAC","66-75",6,0.628
+2,"PDAC vs Benign","PCX121","PDAC","56-65",10,0.6
+2,"PDAC vs Benign","PCX124","Benign","76 or older",1,0.032
+2,"PDAC vs Benign","PCX131","PDAC","66-75",7,0.564
+2,"PDAC vs Benign","PCX136","Benign","56-65",9,0.536
+2,"PDAC vs Benign","PCX140","Benign","46-55",5,0.236
+2,"PDAC vs Benign","PCX145","PDAC","76 or older",9,0.708
+2,"PDAC vs Benign","PCX146","PDAC","66-75",1,0.868
+2,"PDAC vs Benign","PCX147","PDAC","76 or older",10,0.7
+2,"PDAC vs Benign","PCX151","Benign","66-75",10,0.032
+2,"PDAC vs Benign","PCX152","PDAC","66-75",9,0.344
+2,"PDAC vs Benign","PCX154","PDAC","56-65",3,0.736
+2,"PDAC vs Benign","PCX155","Benign","36-45",7,0.088
+3,"PDAC vs Benign","PCX1","Benign","66-75",5,0.84
+3,"PDAC vs Benign","PCX2","PDAC","76 or older",7,0.884
+3,"PDAC vs Benign","PCX4","PDAC","76 or older",1,0.82
+3,"PDAC vs Benign","PCX5","PDAC","56-65",9,0.712
+3,"PDAC vs Benign","PCX6","Benign","66-75",2,0.288
+3,"PDAC vs Benign","PCX7","Benign","46-55",9,0.276
+3,"PDAC vs Benign","PCX10","Benign","66-75",6,0.52
+3,"PDAC vs Benign","PCX14","PDAC","66-75",7,0.58
+3,"PDAC vs Benign","PCX18","PDAC","66-75",8,0.324
+3,"PDAC vs Benign","PCX26","Benign","36-45",10,0.056
+3,"PDAC vs Benign","PCX28","Benign","35 or younger",3,0.02
+3,"PDAC vs Benign","PCX29","Benign","66-75",1,0.024
+3,"PDAC vs Benign","PCX31","Benign","66-75",8,0.336
+3,"PDAC vs Benign","PCX32","PDAC","66-75",5,0.596
+3,"PDAC vs Benign","PCX34","PDAC","56-65",2,0.304
+3,"PDAC vs Benign","PCX37","Benign","36-45",10,0.016
+3,"PDAC vs Benign","PCX38","Benign","46-55",10,0.036
+3,"PDAC vs Benign","PCX39","Benign","66-75",1,0.068
+3,"PDAC vs Benign","PCX41","Benign","66-75",7,0.016
+3,"PDAC vs Benign","PCX43","Benign","46-55",2,0.412
+3,"PDAC vs Benign","PCX49","Benign","35 or younger",9,0.008
+3,"PDAC vs Benign","PCX50","Benign","66-75",8,0.108
+3,"PDAC vs Benign","PCX51","Benign","35 or younger",9,0.064
+3,"PDAC vs Benign","PCX59","Benign","66-75",3,0.384
+3,"PDAC vs Benign","PCX60","Benign","36-45",4,0.048
+3,"PDAC vs Benign","PCX64","Benign","76 or older",2,0.264
+3,"PDAC vs Benign","PCX65","Benign","46-55",8,0.02
+3,"PDAC vs Benign","PCX66","Benign","66-75",6,0.016
+3,"PDAC vs Benign","PCX68","Benign","35 or younger",5,0.14
+3,"PDAC vs Benign","PCX70","Benign","66-75",7,0.224
+3,"PDAC vs Benign","PCX72","PDAC","76 or older",6,0.628
+3,"PDAC vs Benign","PCX73","Benign","56-65",8,0.1
+3,"PDAC vs Benign","PCX74","PDAC","66-75",8,0.94
+3,"PDAC vs Benign","PCX77","Benign","56-65",10,0.42
+3,"PDAC vs Benign","PCX79","Benign","66-75",9,0.2
+3,"PDAC vs Benign","PCX81","Benign","36-45",6,0.084
+3,"PDAC vs Benign","PCX84","Benign","66-75",7,0.18
+3,"PDAC vs Benign","PCX85","Benign","36-45",5,0.156
+3,"PDAC vs Benign","PCX87","Benign","46-55",6,0.072
+3,"PDAC vs Benign","PCX88","PDAC","66-75",1,0.82
+3,"PDAC vs Benign","PCX89","Benign","35 or younger",1,0.252
+3,"PDAC vs Benign","PCX90","Benign","46-55",3,0.256
+3,"PDAC vs Benign","PCX92","Benign","36-45",4,0.252
+3,"PDAC vs Benign","PCX94","Benign","46-55",4,0.1
+3,"PDAC vs Benign","PCX95","Benign","36-45",4,0.14
+3,"PDAC vs Benign","PCX96","Benign","36-45",7,0.076
+3,"PDAC vs Benign","PCX97","Benign","46-55",2,0.12
+3,"PDAC vs Benign","PCX101","PDAC","46-55",10,0.532
+3,"PDAC vs Benign","PCX105","Benign","66-75",1,0.452
+3,"PDAC vs Benign","PCX106","PDAC","66-75",4,0.792
+3,"PDAC vs Benign","PCX107","Benign","56-65",3,0.116
+3,"PDAC vs Benign","PCX110","Benign","66-75",4,0.196
+3,"PDAC vs Benign","PCX113","Benign","56-65",1,0.228
+3,"PDAC vs Benign","PCX115","Benign","56-65",7,0.236
+3,"PDAC vs Benign","PCX116","Benign","56-65",6,0.192
+3,"PDAC vs Benign","PCX118","PDAC","66-75",3,0.512
+3,"PDAC vs Benign","PCX121","PDAC","56-65",9,0.496
+3,"PDAC vs Benign","PCX124","Benign","76 or older",2,0.008
+3,"PDAC vs Benign","PCX131","PDAC","66-75",3,0.52
+3,"PDAC vs Benign","PCX136","Benign","56-65",5,0.612
+3,"PDAC vs Benign","PCX140","Benign","46-55",5,0.192
+3,"PDAC vs Benign","PCX145","PDAC","76 or older",6,0.664
+3,"PDAC vs Benign","PCX146","PDAC","66-75",5,0.88
+3,"PDAC vs Benign","PCX147","PDAC","76 or older",4,0.736
+3,"PDAC vs Benign","PCX151","Benign","66-75",8,0.04
+3,"PDAC vs Benign","PCX152","PDAC","66-75",10,0.392
+3,"PDAC vs Benign","PCX154","PDAC","56-65",2,0.776
+3,"PDAC vs Benign","PCX155","Benign","36-45",3,0.092
+4,"PDAC vs Benign","PCX1","Benign","66-75",1,0.816
+4,"PDAC vs Benign","PCX2","PDAC","76 or older",10,0.84
+4,"PDAC vs Benign","PCX4","PDAC","76 or older",3,0.816
+4,"PDAC vs Benign","PCX5","PDAC","56-65",7,0.708
+4,"PDAC vs Benign","PCX6","Benign","66-75",3,0.3
+4,"PDAC vs Benign","PCX7","Benign","46-55",7,0.264
+4,"PDAC vs Benign","PCX10","Benign","66-75",4,0.552
+4,"PDAC vs Benign","PCX14","PDAC","66-75",5,0.492
+4,"PDAC vs Benign","PCX18","PDAC","66-75",8,0.284
+4,"PDAC vs Benign","PCX26","Benign","36-45",10,0.028
+4,"PDAC vs Benign","PCX28","Benign","35 or younger",8,0.008
+4,"PDAC vs Benign","PCX29","Benign","66-75",2,0.024
+4,"PDAC vs Benign","PCX31","Benign","66-75",4,0.392
+4,"PDAC vs Benign","PCX32","PDAC","66-75",4,0.58
+4,"PDAC vs Benign","PCX34","PDAC","56-65",10,0.252
+4,"PDAC vs Benign","PCX37","Benign","36-45",1,0.032
+4,"PDAC vs Benign","PCX38","Benign","46-55",10,0.04
+4,"PDAC vs Benign","PCX39","Benign","66-75",5,0.044
+4,"PDAC vs Benign","PCX41","Benign","66-75",7,0.004
+4,"PDAC vs Benign","PCX43","Benign","46-55",2,0.468
+4,"PDAC vs Benign","PCX49","Benign","35 or younger",2,0.004
+4,"PDAC vs Benign","PCX50","Benign","66-75",5,0.104
+4,"PDAC vs Benign","PCX51","Benign","35 or younger",5,0.052
+4,"PDAC vs Benign","PCX59","Benign","66-75",9,0.396
+4,"PDAC vs Benign","PCX60","Benign","36-45",2,0.032
+4,"PDAC vs Benign","PCX64","Benign","76 or older",4,0.244
+4,"PDAC vs Benign","PCX65","Benign","46-55",6,0.016
+4,"PDAC vs Benign","PCX66","Benign","66-75",7,0.012
+4,"PDAC vs Benign","PCX68","Benign","35 or younger",1,0.048
+4,"PDAC vs Benign","PCX70","Benign","66-75",8,0.184
+4,"PDAC vs Benign","PCX72","PDAC","76 or older",1,0.664
+4,"PDAC vs Benign","PCX73","Benign","56-65",3,0.108
+4,"PDAC vs Benign","PCX74","PDAC","66-75",6,0.868
+4,"PDAC vs Benign","PCX77","Benign","56-65",4,0.504
+4,"PDAC vs Benign","PCX79","Benign","66-75",1,0.228
+4,"PDAC vs Benign","PCX81","Benign","36-45",9,0.112
+4,"PDAC vs Benign","PCX84","Benign","66-75",10,0.22
+4,"PDAC vs Benign","PCX85","Benign","36-45",5,0.192
+4,"PDAC vs Benign","PCX87","Benign","46-55",3,0.06
+4,"PDAC vs Benign","PCX88","PDAC","66-75",3,0.84
+4,"PDAC vs Benign","PCX89","Benign","35 or younger",2,0.248
+4,"PDAC vs Benign","PCX90","Benign","46-55",5,0.224
+4,"PDAC vs Benign","PCX92","Benign","36-45",9,0.3
+4,"PDAC vs Benign","PCX94","Benign","46-55",6,0.068
+4,"PDAC vs Benign","PCX95","Benign","36-45",10,0.132
+4,"PDAC vs Benign","PCX96","Benign","36-45",4,0.096
+4,"PDAC vs Benign","PCX97","Benign","46-55",8,0.116
+4,"PDAC vs Benign","PCX101","PDAC","46-55",5,0.544
+4,"PDAC vs Benign","PCX105","Benign","66-75",1,0.484
+4,"PDAC vs Benign","PCX106","PDAC","66-75",1,0.888
+4,"PDAC vs Benign","PCX107","Benign","56-65",3,0.136
+4,"PDAC vs Benign","PCX110","Benign","66-75",6,0.12
+4,"PDAC vs Benign","PCX113","Benign","56-65",7,0.22
+4,"PDAC vs Benign","PCX115","Benign","56-65",8,0.24
+4,"PDAC vs Benign","PCX116","Benign","56-65",6,0.248
+4,"PDAC vs Benign","PCX118","PDAC","66-75",4,0.58
+4,"PDAC vs Benign","PCX121","PDAC","56-65",6,0.528
+4,"PDAC vs Benign","PCX124","Benign","76 or older",8,0.012
+4,"PDAC vs Benign","PCX131","PDAC","66-75",2,0.588
+4,"PDAC vs Benign","PCX136","Benign","56-65",3,0.56
+4,"PDAC vs Benign","PCX140","Benign","46-55",6,0.176
+4,"PDAC vs Benign","PCX145","PDAC","76 or older",7,0.64
+4,"PDAC vs Benign","PCX146","PDAC","66-75",9,0.848
+4,"PDAC vs Benign","PCX147","PDAC","76 or older",8,0.696
+4,"PDAC vs Benign","PCX151","Benign","66-75",7,0.012
+4,"PDAC vs Benign","PCX152","PDAC","66-75",2,0.428
+4,"PDAC vs Benign","PCX154","PDAC","56-65",9,0.812
+4,"PDAC vs Benign","PCX155","Benign","36-45",9,0.108
+5,"PDAC vs Benign","PCX1","Benign","66-75",2,0.868
+5,"PDAC vs Benign","PCX2","PDAC","76 or older",6,0.856
+5,"PDAC vs Benign","PCX4","PDAC","76 or older",3,0.824
+5,"PDAC vs Benign","PCX5","PDAC","56-65",8,0.644
+5,"PDAC vs Benign","PCX6","Benign","66-75",3,0.276
+5,"PDAC vs Benign","PCX7","Benign","46-55",5,0.316
+5,"PDAC vs Benign","PCX10","Benign","66-75",1,0.532
+5,"PDAC vs Benign","PCX14","PDAC","66-75",6,0.528
+5,"PDAC vs Benign","PCX18","PDAC","66-75",4,0.328
+5,"PDAC vs Benign","PCX26","Benign","36-45",1,0.06
+5,"PDAC vs Benign","PCX28","Benign","35 or younger",1,0.004
+5,"PDAC vs Benign","PCX29","Benign","66-75",10,0.008
+5,"PDAC vs Benign","PCX31","Benign","66-75",7,0.364
+5,"PDAC vs Benign","PCX32","PDAC","66-75",8,0.564
+5,"PDAC vs Benign","PCX34","PDAC","56-65",1,0.224
+5,"PDAC vs Benign","PCX37","Benign","36-45",9,0.02
+5,"PDAC vs Benign","PCX38","Benign","46-55",3,0.096
+5,"PDAC vs Benign","PCX39","Benign","66-75",8,0.088
+5,"PDAC vs Benign","PCX41","Benign","66-75",2,0.004
+5,"PDAC vs Benign","PCX43","Benign","46-55",6,0.464
+5,"PDAC vs Benign","PCX49","Benign","35 or younger",6,0
+5,"PDAC vs Benign","PCX50","Benign","66-75",7,0.12
+5,"PDAC vs Benign","PCX51","Benign","35 or younger",9,0.052
+5,"PDAC vs Benign","PCX59","Benign","66-75",2,0.38
+5,"PDAC vs Benign","PCX60","Benign","36-45",8,0.068
+5,"PDAC vs Benign","PCX64","Benign","76 or older",4,0.276
+5,"PDAC vs Benign","PCX65","Benign","46-55",10,0.06
+5,"PDAC vs Benign","PCX66","Benign","66-75",7,0.016
+5,"PDAC vs Benign","PCX68","Benign","35 or younger",5,0.084
+5,"PDAC vs Benign","PCX70","Benign","66-75",2,0.224
+5,"PDAC vs Benign","PCX72","PDAC","76 or older",2,0.728
+5,"PDAC vs Benign","PCX73","Benign","56-65",10,0.124
+5,"PDAC vs Benign","PCX74","PDAC","66-75",2,0.944
+5,"PDAC vs Benign","PCX77","Benign","56-65",7,0.416
+5,"PDAC vs Benign","PCX79","Benign","66-75",2,0.224
+5,"PDAC vs Benign","PCX81","Benign","36-45",3,0.08
+5,"PDAC vs Benign","PCX84","Benign","66-75",6,0.168
+5,"PDAC vs Benign","PCX85","Benign","36-45",5,0.18
+5,"PDAC vs Benign","PCX87","Benign","46-55",4,0.084
+5,"PDAC vs Benign","PCX88","PDAC","66-75",10,0.784
+5,"PDAC vs Benign","PCX89","Benign","35 or younger",8,0.212
+5,"PDAC vs Benign","PCX90","Benign","46-55",6,0.228
+5,"PDAC vs Benign","PCX92","Benign","36-45",4,0.256
+5,"PDAC vs Benign","PCX94","Benign","46-55",3,0.108
+5,"PDAC vs Benign","PCX95","Benign","36-45",9,0.124
+5,"PDAC vs Benign","PCX96","Benign","36-45",5,0.052
+5,"PDAC vs Benign","PCX97","Benign","46-55",4,0.1
+5,"PDAC vs Benign","PCX101","PDAC","46-55",4,0.588
+5,"PDAC vs Benign","PCX105","Benign","66-75",8,0.444
+5,"PDAC vs Benign","PCX106","PDAC","66-75",10,0.752
+5,"PDAC vs Benign","PCX107","Benign","56-65",10,0.124
+5,"PDAC vs Benign","PCX110","Benign","66-75",7,0.204
+5,"PDAC vs Benign","PCX113","Benign","56-65",1,0.188
+5,"PDAC vs Benign","PCX115","Benign","56-65",3,0.304
+5,"PDAC vs Benign","PCX116","Benign","56-65",5,0.228
+5,"PDAC vs Benign","PCX118","PDAC","66-75",7,0.552
+5,"PDAC vs Benign","PCX121","PDAC","56-65",1,0.512
+5,"PDAC vs Benign","PCX124","Benign","76 or older",9,0.02
+5,"PDAC vs Benign","PCX131","PDAC","66-75",5,0.564
+5,"PDAC vs Benign","PCX136","Benign","56-65",4,0.58
+5,"PDAC vs Benign","PCX140","Benign","46-55",1,0.208
+5,"PDAC vs Benign","PCX145","PDAC","76 or older",5,0.712
+5,"PDAC vs Benign","PCX146","PDAC","66-75",3,0.876
+5,"PDAC vs Benign","PCX147","PDAC","76 or older",9,0.688
+5,"PDAC vs Benign","PCX151","Benign","66-75",6,0.048
+5,"PDAC vs Benign","PCX152","PDAC","66-75",7,0.328
+5,"PDAC vs Benign","PCX154","PDAC","56-65",9,0.724
+5,"PDAC vs Benign","PCX155","Benign","36-45",8,0.084
+1,"PDAC vs Non-Cancer","PCX1","Benign","66-75",1,0.82
+1,"PDAC vs Non-Cancer","PCX2","PDAC","76 or older",3,0.868
+1,"PDAC vs Non-Cancer","PCX4","PDAC","76 or older",9,0.852
+1,"PDAC vs Non-Cancer","PCX5","PDAC","56-65",2,0.688
+1,"PDAC vs Non-Cancer","PCX6","Benign","66-75",8,0.16
+1,"PDAC vs Non-Cancer","PCX7","Benign","46-55",9,0.244
+1,"PDAC vs Non-Cancer","PCX9","Pancreatitis","36-45",1,0.18
+1,"PDAC vs Non-Cancer","PCX10","Benign","66-75",4,0.316
+1,"PDAC vs Non-Cancer","PCX11","IPMN","76 or older",7,0.32
+1,"PDAC vs Non-Cancer","PCX12","Pancreatitis","46-55",3,0.164
+1,"PDAC vs Non-Cancer","PCX13","Pancreatitis","46-55",4,0.224
+1,"PDAC vs Non-Cancer","PCX14","PDAC","66-75",7,0.412
+1,"PDAC vs Non-Cancer","PCX15","Pancreatitis","56-65",2,0.312
+1,"PDAC vs Non-Cancer","PCX16","IPMN","56-65",9,0.168
+1,"PDAC vs Non-Cancer","PCX17","Pancreatitis","56-65",1,0.012
+1,"PDAC vs Non-Cancer","PCX18","PDAC","66-75",9,0.308
+1,"PDAC vs Non-Cancer","PCX19","Pancreatitis","46-55",7,0.276
+1,"PDAC vs Non-Cancer","PCX20","IPMN","66-75",5,0.224
+1,"PDAC vs Non-Cancer","PCX21","Pancreatitis","46-55",1,0.052
+1,"PDAC vs Non-Cancer","PCX22","Pancreatitis","56-65",6,0.024
+1,"PDAC vs Non-Cancer","PCX23","Pancreatitis","35 or younger",4,0.028
+1,"PDAC vs Non-Cancer","PCX24","Pancreatitis","46-55",4,0
+1,"PDAC vs Non-Cancer","PCX26","Benign","36-45",7,0.032
+1,"PDAC vs Non-Cancer","PCX27","IPMN","56-65",3,0.008
+1,"PDAC vs Non-Cancer","PCX28","Benign","35 or younger",9,0.012
+1,"PDAC vs Non-Cancer","PCX29","Benign","66-75",1,0.024
+1,"PDAC vs Non-Cancer","PCX30","Pancreatitis","76 or older",7,0.032
+1,"PDAC vs Non-Cancer","PCX31","Benign","66-75",9,0.24
+1,"PDAC vs Non-Cancer","PCX32","PDAC","66-75",8,0.588
+1,"PDAC vs Non-Cancer","PCX34","PDAC","56-65",2,0.168
+1,"PDAC vs Non-Cancer","PCX35","Pancreatitis","66-75",2,0.02
+1,"PDAC vs Non-Cancer","PCX36","Pancreatitis","66-75",9,0.008
+1,"PDAC vs Non-Cancer","PCX37","Benign","36-45",1,0.004
+1,"PDAC vs Non-Cancer","PCX38","Benign","46-55",4,0.08
+1,"PDAC vs Non-Cancer","PCX39","Benign","66-75",4,0.036
+1,"PDAC vs Non-Cancer","PCX40","Pancreatitis","36-45",3,0.148
+1,"PDAC vs Non-Cancer","PCX41","Benign","66-75",4,0.008
+1,"PDAC vs Non-Cancer","PCX42","Pancreatitis","56-65",5,0.108
+1,"PDAC vs Non-Cancer","PCX43","Benign","46-55",10,0.44
+1,"PDAC vs Non-Cancer","PCX44","IPMN","66-75",7,0.084
+1,"PDAC vs Non-Cancer","PCX45","Pancreatitis","35 or younger",2,0.004
+1,"PDAC vs Non-Cancer","PCX46","IPMN","66-75",8,0.596
+1,"PDAC vs Non-Cancer","PCX47","Pancreatitis","66-75",10,0.336
+1,"PDAC vs Non-Cancer","PCX48","Pancreatitis","66-75",8,0.072
+1,"PDAC vs Non-Cancer","PCX49","Benign","35 or younger",8,0.004
+1,"PDAC vs Non-Cancer","PCX50","Benign","66-75",2,0.012
+1,"PDAC vs Non-Cancer","PCX51","Benign","35 or younger",2,0.016
+1,"PDAC vs Non-Cancer","PCX52","IPMN","66-75",10,0.008
+1,"PDAC vs Non-Cancer","PCX54","IPMN","66-75",3,0.012
+1,"PDAC vs Non-Cancer","PCX55","Pancreatitis","56-65",5,0.192
+1,"PDAC vs Non-Cancer","PCX57","Pancreatitis","76 or older",4,0.032
+1,"PDAC vs Non-Cancer","PCX58","Pancreatitis","46-55",3,0.368
+1,"PDAC vs Non-Cancer","PCX59","Benign","66-75",3,0.276
+1,"PDAC vs Non-Cancer","PCX60","Benign","36-45",10,0.02
+1,"PDAC vs Non-Cancer","PCX62","Pancreatitis","46-55",6,0.204
+1,"PDAC vs Non-Cancer","PCX63","Pancreatitis","66-75",4,0.164
+1,"PDAC vs Non-Cancer","PCX64","Benign","76 or older",2,0.256
+1,"PDAC vs Non-Cancer","PCX65","Benign","46-55",6,0.016
+1,"PDAC vs Non-Cancer","PCX66","Benign","66-75",2,0.016
+1,"PDAC vs Non-Cancer","PCX67","IPMN","66-75",5,0.156
+1,"PDAC vs Non-Cancer","PCX68","Benign","35 or younger",8,0.024
+1,"PDAC vs Non-Cancer","PCX69","Pancreatitis","66-75",2,0.076
+1,"PDAC vs Non-Cancer","PCX70","Benign","66-75",5,0.12
+1,"PDAC vs Non-Cancer","PCX71","Pancreatitis","36-45",3,0.004
+1,"PDAC vs Non-Cancer","PCX72","PDAC","76 or older",8,0.612
+1,"PDAC vs Non-Cancer","PCX73","Benign","56-65",3,0.108
+1,"PDAC vs Non-Cancer","PCX74","PDAC","66-75",6,0.856
+1,"PDAC vs Non-Cancer","PCX75","Pancreatitis","35 or younger",8,0.26
+1,"PDAC vs Non-Cancer","PCX77","Benign","56-65",1,0.428
+1,"PDAC vs Non-Cancer","PCX78","Pancreatitis","66-75",3,0.288
+1,"PDAC vs Non-Cancer","PCX79","Benign","66-75",6,0.164
+1,"PDAC vs Non-Cancer","PCX81","Benign","36-45",6,0.056
+1,"PDAC vs Non-Cancer","PCX82","Pancreatitis","56-65",6,0.244
+1,"PDAC vs Non-Cancer","PCX83","Pancreatitis","66-75",9,0.168
+1,"PDAC vs Non-Cancer","PCX84","Benign","66-75",7,0.092
+1,"PDAC vs Non-Cancer","PCX85","Benign","36-45",9,0.072
+1,"PDAC vs Non-Cancer","PCX86","Pancreatitis","66-75",4,0.272
+1,"PDAC vs Non-Cancer","PCX87","Benign","46-55",8,0.016
+1,"PDAC vs Non-Cancer","PCX88","PDAC","66-75",1,0.82
+1,"PDAC vs Non-Cancer","PCX89","Benign","35 or younger",5,0.204
+1,"PDAC vs Non-Cancer","PCX90","Benign","46-55",2,0.128
+1,"PDAC vs Non-Cancer","PCX91","IPMN","76 or older",5,0.056
+1,"PDAC vs Non-Cancer","PCX92","Benign","36-45",1,0.228
+1,"PDAC vs Non-Cancer","PCX93","Pancreatitis","56-65",10,0.216
+1,"PDAC vs Non-Cancer","PCX94","Benign","46-55",1,0.056
+1,"PDAC vs Non-Cancer","PCX95","Benign","36-45",8,0.128
+1,"PDAC vs Non-Cancer","PCX96","Benign","36-45",7,0.044
+1,"PDAC vs Non-Cancer","PCX97","Benign","46-55",9,0.044
+1,"PDAC vs Non-Cancer","PCX98","IPMN","66-75",10,0.128
+1,"PDAC vs Non-Cancer","PCX99","Pancreatitis","66-75",3,0.368
+1,"PDAC vs Non-Cancer","PCX100","Pancreatitis","56-65",9,0.156
+1,"PDAC vs Non-Cancer","PCX101","PDAC","46-55",4,0.524
+1,"PDAC vs Non-Cancer","PCX102","Pancreatitis","66-75",6,0.32
+1,"PDAC vs Non-Cancer","PCX103","Pancreatitis","36-45",10,0.144
+1,"PDAC vs Non-Cancer","PCX104","Pancreatitis","36-45",1,0.304
+1,"PDAC vs Non-Cancer","PCX105","Benign","66-75",8,0.304
+1,"PDAC vs Non-Cancer","PCX106","PDAC","66-75",7,0.82
+1,"PDAC vs Non-Cancer","PCX107","Benign","56-65",6,0.06
+1,"PDAC vs Non-Cancer","PCX108","Pancreatitis","66-75",9,0.408
+1,"PDAC vs Non-Cancer","PCX109","Pancreatitis","36-45",10,0.244
+1,"PDAC vs Non-Cancer","PCX110","Benign","66-75",10,0.056
+1,"PDAC vs Non-Cancer","PCX111","Pancreatitis","46-55",7,0.116
+1,"PDAC vs Non-Cancer","PCX112","Pancreatitis","66-75",5,0.188
+1,"PDAC vs Non-Cancer","PCX113","Benign","56-65",10,0.196
+1,"PDAC vs Non-Cancer","PCX114","Pancreatitis","36-45",3,0.188
+1,"PDAC vs Non-Cancer","PCX115","Benign","56-65",5,0.14
+1,"PDAC vs Non-Cancer","PCX116","Benign","56-65",6,0.188
+1,"PDAC vs Non-Cancer","PCX117","Pancreatitis","46-55",6,0.132
+1,"PDAC vs Non-Cancer","PCX118","PDAC","66-75",6,0.436
+1,"PDAC vs Non-Cancer","PCX120","Pancreatitis","36-45",10,0.236
+1,"PDAC vs Non-Cancer","PCX121","PDAC","56-65",10,0.388
+1,"PDAC vs Non-Cancer","PCX122","Pancreatitis","36-45",2,0.024
+1,"PDAC vs Non-Cancer","PCX124","Benign","76 or older",9,0.012
+1,"PDAC vs Non-Cancer","PCX125","Pancreatitis","46-55",1,0.18
+1,"PDAC vs Non-Cancer","PCX126","IPMN","35 or younger",7,0.012
+1,"PDAC vs Non-Cancer","PCX127","Pancreatitis","36-45",7,0.172
+1,"PDAC vs Non-Cancer","PCX128","Pancreatitis","56-65",8,0.156
+1,"PDAC vs Non-Cancer","PCX129","Pancreatitis","66-75",3,0.176
+1,"PDAC vs Non-Cancer","PCX130","Pancreatitis","56-65",7,0.208
+1,"PDAC vs Non-Cancer","PCX131","PDAC","66-75",4,0.496
+1,"PDAC vs Non-Cancer","PCX132","IPMN","66-75",3,0.136
+1,"PDAC vs Non-Cancer","PCX133","Pancreatitis","56-65",1,0.104
+1,"PDAC vs Non-Cancer","PCX134","Pancreatitis","46-55",1,0.3
+1,"PDAC vs Non-Cancer","PCX135","Pancreatitis","66-75",8,0.236
+1,"PDAC vs Non-Cancer","PCX136","Benign","56-65",5,0.512
+1,"PDAC vs Non-Cancer","PCX137","Pancreatitis","56-65",6,0.104
+1,"PDAC vs Non-Cancer","PCX138","IPMN","66-75",2,0.172
+1,"PDAC vs Non-Cancer","PCX139","Pancreatitis","56-65",4,0.252
+1,"PDAC vs Non-Cancer","PCX140","Benign","46-55",2,0.136
+1,"PDAC vs Non-Cancer","PCX141","Pancreatitis","56-65",5,0.116
+1,"PDAC vs Non-Cancer","PCX142","Pancreatitis","36-45",9,0.156
+1,"PDAC vs Non-Cancer","PCX143","IPMN","56-65",6,0.064
+1,"PDAC vs Non-Cancer","PCX144","Pancreatitis","36-45",5,0.276
+1,"PDAC vs Non-Cancer","PCX145","PDAC","76 or older",1,0.652
+1,"PDAC vs Non-Cancer","PCX146","PDAC","66-75",5,0.848
+1,"PDAC vs Non-Cancer","PCX147","PDAC","76 or older",3,0.608
+1,"PDAC vs Non-Cancer","PCX148","IPMN","76 or older",10,0.208
+1,"PDAC vs Non-Cancer","PCX149","Pancreatitis","46-55",2,0.064
+1,"PDAC vs Non-Cancer","PCX150","Pancreatitis","56-65",8,0.04
+1,"PDAC vs Non-Cancer","PCX151","Benign","66-75",4,0.028
+1,"PDAC vs Non-Cancer","PCX152","PDAC","66-75",5,0.348
+1,"PDAC vs Non-Cancer","PCX154","PDAC","56-65",10,0.736
+1,"PDAC vs Non-Cancer","PCX155","Benign","36-45",7,0.08
+2,"PDAC vs Non-Cancer","PCX1","Benign","66-75",5,0.844
+2,"PDAC vs Non-Cancer","PCX2","PDAC","76 or older",10,0.884
+2,"PDAC vs Non-Cancer","PCX4","PDAC","76 or older",9,0.852
+2,"PDAC vs Non-Cancer","PCX5","PDAC","56-65",7,0.704
+2,"PDAC vs Non-Cancer","PCX6","Benign","66-75",9,0.204
+2,"PDAC vs Non-Cancer","PCX7","Benign","46-55",10,0.228
+2,"PDAC vs Non-Cancer","PCX9","Pancreatitis","36-45",6,0.144
+2,"PDAC vs Non-Cancer","PCX10","Benign","66-75",2,0.368
+2,"PDAC vs Non-Cancer","PCX11","IPMN","76 or older",8,0.344
+2,"PDAC vs Non-Cancer","PCX12","Pancreatitis","46-55",7,0.136
+2,"PDAC vs Non-Cancer","PCX13","Pancreatitis","46-55",3,0.204
+2,"PDAC vs Non-Cancer","PCX14","PDAC","66-75",5,0.488
+2,"PDAC vs Non-Cancer","PCX15","Pancreatitis","56-65",1,0.356
+2,"PDAC vs Non-Cancer","PCX16","IPMN","56-65",6,0.112
+2,"PDAC vs Non-Cancer","PCX17","Pancreatitis","56-65",1,0.028
+2,"PDAC vs Non-Cancer","PCX18","PDAC","66-75",8,0.256
+2,"PDAC vs Non-Cancer","PCX19","Pancreatitis","46-55",10,0.304
+2,"PDAC vs Non-Cancer","PCX20","IPMN","66-75",5,0.2
+2,"PDAC vs Non-Cancer","PCX21","Pancreatitis","46-55",5,0.052
+2,"PDAC vs Non-Cancer","PCX22","Pancreatitis","56-65",3,0.004
+2,"PDAC vs Non-Cancer","PCX23","Pancreatitis","35 or younger",10,0.048
+2,"PDAC vs Non-Cancer","PCX24","Pancreatitis","46-55",6,0
+2,"PDAC vs Non-Cancer","PCX26","Benign","36-45",2,0.02
+2,"PDAC vs Non-Cancer","PCX27","IPMN","56-65",5,0.012
+2,"PDAC vs Non-Cancer","PCX28","Benign","35 or younger",3,0.004
+2,"PDAC vs Non-Cancer","PCX29","Benign","66-75",8,0.02
+2,"PDAC vs Non-Cancer","PCX30","Pancreatitis","76 or older",3,0.04
+2,"PDAC vs Non-Cancer","PCX31","Benign","66-75",4,0.3
+2,"PDAC vs Non-Cancer","PCX32","PDAC","66-75",4,0.508
+2,"PDAC vs Non-Cancer","PCX34","PDAC","56-65",2,0.188
+2,"PDAC vs Non-Cancer","PCX35","Pancreatitis","66-75",10,0.048
+2,"PDAC vs Non-Cancer","PCX36","Pancreatitis","66-75",3,0
+2,"PDAC vs Non-Cancer","PCX37","Benign","36-45",8,0.012
+2,"PDAC vs Non-Cancer","PCX38","Benign","46-55",10,0.04
+2,"PDAC vs Non-Cancer","PCX39","Benign","66-75",6,0.044
+2,"PDAC vs Non-Cancer","PCX40","Pancreatitis","36-45",5,0.092
+2,"PDAC vs Non-Cancer","PCX41","Benign","66-75",8,0.004
+2,"PDAC vs Non-Cancer","PCX42","Pancreatitis","56-65",10,0.124
+2,"PDAC vs Non-Cancer","PCX43","Benign","46-55",3,0.308
+2,"PDAC vs Non-Cancer","PCX44","IPMN","66-75",9,0.084
+2,"PDAC vs Non-Cancer","PCX45","Pancreatitis","35 or younger",2,0.004
+2,"PDAC vs Non-Cancer","PCX46","IPMN","66-75",5,0.564
+2,"PDAC vs Non-Cancer","PCX47","Pancreatitis","66-75",6,0.252
+2,"PDAC vs Non-Cancer","PCX48","Pancreatitis","66-75",2,0.024
+2,"PDAC vs Non-Cancer","PCX49","Benign","35 or younger",2,0.008
+2,"PDAC vs Non-Cancer","PCX50","Benign","66-75",7,0.036
+2,"PDAC vs Non-Cancer","PCX51","Benign","35 or younger",9,0.04
+2,"PDAC vs Non-Cancer","PCX52","IPMN","66-75",1,0.016
+2,"PDAC vs Non-Cancer","PCX54","IPMN","66-75",8,0.004
+2,"PDAC vs Non-Cancer","PCX55","Pancreatitis","56-65",3,0.256
+2,"PDAC vs Non-Cancer","PCX57","Pancreatitis","76 or older",9,0.012
+2,"PDAC vs Non-Cancer","PCX58","Pancreatitis","46-55",2,0.42
+2,"PDAC vs Non-Cancer","PCX59","Benign","66-75",2,0.268
+2,"PDAC vs Non-Cancer","PCX60","Benign","36-45",8,0.02
+2,"PDAC vs Non-Cancer","PCX62","Pancreatitis","46-55",3,0.136
+2,"PDAC vs Non-Cancer","PCX63","Pancreatitis","66-75",6,0.192
+2,"PDAC vs Non-Cancer","PCX64","Benign","76 or older",7,0.248
+2,"PDAC vs Non-Cancer","PCX65","Benign","46-55",1,0
+2,"PDAC vs Non-Cancer","PCX66","Benign","66-75",1,0.008
+2,"PDAC vs Non-Cancer","PCX67","IPMN","66-75",4,0.112
+2,"PDAC vs Non-Cancer","PCX68","Benign","35 or younger",4,0.016
+2,"PDAC vs Non-Cancer","PCX69","Pancreatitis","66-75",10,0.12
+2,"PDAC vs Non-Cancer","PCX70","Benign","66-75",8,0.16
+2,"PDAC vs Non-Cancer","PCX71","Pancreatitis","36-45",1,0.016
+2,"PDAC vs Non-Cancer","PCX72","PDAC","76 or older",2,0.52
+2,"PDAC vs Non-Cancer","PCX73","Benign","56-65",7,0.072
+2,"PDAC vs Non-Cancer","PCX74","PDAC","66-75",6,0.868
+2,"PDAC vs Non-Cancer","PCX75","Pancreatitis","35 or younger",6,0.196
+2,"PDAC vs Non-Cancer","PCX77","Benign","56-65",8,0.416
+2,"PDAC vs Non-Cancer","PCX78","Pancreatitis","66-75",1,0.196
+2,"PDAC vs Non-Cancer","PCX79","Benign","66-75",9,0.188
+2,"PDAC vs Non-Cancer","PCX81","Benign","36-45",1,0.08
+2,"PDAC vs Non-Cancer","PCX82","Pancreatitis","56-65",5,0.3
+2,"PDAC vs Non-Cancer","PCX83","Pancreatitis","66-75",3,0.112
+2,"PDAC vs Non-Cancer","PCX84","Benign","66-75",5,0.14
+2,"PDAC vs Non-Cancer","PCX85","Benign","36-45",4,0.084
+2,"PDAC vs Non-Cancer","PCX86","Pancreatitis","66-75",10,0.316
+2,"PDAC vs Non-Cancer","PCX87","Benign","46-55",2,0.016
+2,"PDAC vs Non-Cancer","PCX88","PDAC","66-75",1,0.784
+2,"PDAC vs Non-Cancer","PCX89","Benign","35 or younger",9,0.216
+2,"PDAC vs Non-Cancer","PCX90","Benign","46-55",7,0.2
+2,"PDAC vs Non-Cancer","PCX91","IPMN","76 or older",5,0.08
+2,"PDAC vs Non-Cancer","PCX92","Benign","36-45",8,0.164
+2,"PDAC vs Non-Cancer","PCX93","Pancreatitis","56-65",9,0.28
+2,"PDAC vs Non-Cancer","PCX94","Benign","46-55",3,0.048
+2,"PDAC vs Non-Cancer","PCX95","Benign","36-45",10,0.08
+2,"PDAC vs Non-Cancer","PCX96","Benign","36-45",1,0.064
+2,"PDAC vs Non-Cancer","PCX97","Benign","46-55",3,0.052
+2,"PDAC vs Non-Cancer","PCX98","IPMN","66-75",7,0.14
+2,"PDAC vs Non-Cancer","PCX99","Pancreatitis","66-75",3,0.272
+2,"PDAC vs Non-Cancer","PCX100","Pancreatitis","56-65",1,0.092
+2,"PDAC vs Non-Cancer","PCX101","PDAC","46-55",8,0.488
+2,"PDAC vs Non-Cancer","PCX102","Pancreatitis","66-75",10,0.332
+2,"PDAC vs Non-Cancer","PCX103","Pancreatitis","36-45",6,0.144
+2,"PDAC vs Non-Cancer","PCX104","Pancreatitis","36-45",4,0.3
+2,"PDAC vs Non-Cancer","PCX105","Benign","66-75",4,0.336
+2,"PDAC vs Non-Cancer","PCX106","PDAC","66-75",5,0.816
+2,"PDAC vs Non-Cancer","PCX107","Benign","56-65",2,0.092
+2,"PDAC vs Non-Cancer","PCX108","Pancreatitis","66-75",5,0.448
+2,"PDAC vs Non-Cancer","PCX109","Pancreatitis","36-45",9,0.22
+2,"PDAC vs Non-Cancer","PCX110","Benign","66-75",3,0.052
+2,"PDAC vs Non-Cancer","PCX111","Pancreatitis","46-55",8,0.092
+2,"PDAC vs Non-Cancer","PCX112","Pancreatitis","66-75",9,0.236
+2,"PDAC vs Non-Cancer","PCX113","Benign","56-65",2,0.12
+2,"PDAC vs Non-Cancer","PCX114","Pancreatitis","36-45",4,0.132
+2,"PDAC vs Non-Cancer","PCX115","Benign","56-65",2,0.128
+2,"PDAC vs Non-Cancer","PCX116","Benign","56-65",4,0.152
+2,"PDAC vs Non-Cancer","PCX117","Pancreatitis","46-55",6,0.092
+2,"PDAC vs Non-Cancer","PCX118","PDAC","66-75",7,0.464
+2,"PDAC vs Non-Cancer","PCX120","Pancreatitis","36-45",4,0.196
+2,"PDAC vs Non-Cancer","PCX121","PDAC","56-65",10,0.4
+2,"PDAC vs Non-Cancer","PCX122","Pancreatitis","36-45",8,0.02
+2,"PDAC vs Non-Cancer","PCX124","Benign","76 or older",7,0.016
+2,"PDAC vs Non-Cancer","PCX125","Pancreatitis","46-55",7,0.196
+2,"PDAC vs Non-Cancer","PCX126","IPMN","35 or younger",4,0.016
+2,"PDAC vs Non-Cancer","PCX127","Pancreatitis","36-45",9,0.172
+2,"PDAC vs Non-Cancer","PCX128","Pancreatitis","56-65",2,0.104
+2,"PDAC vs Non-Cancer","PCX129","Pancreatitis","66-75",8,0.188
+2,"PDAC vs Non-Cancer","PCX130","Pancreatitis","56-65",5,0.196
+2,"PDAC vs Non-Cancer","PCX131","PDAC","66-75",3,0.408
+2,"PDAC vs Non-Cancer","PCX132","IPMN","66-75",6,0.112
+2,"PDAC vs Non-Cancer","PCX133","Pancreatitis","56-65",2,0.072
+2,"PDAC vs Non-Cancer","PCX134","Pancreatitis","46-55",1,0.244
+2,"PDAC vs Non-Cancer","PCX135","Pancreatitis","66-75",10,0.236
+2,"PDAC vs Non-Cancer","PCX136","Benign","56-65",4,0.572
+2,"PDAC vs Non-Cancer","PCX137","Pancreatitis","56-65",9,0.108
+2,"PDAC vs Non-Cancer","PCX138","IPMN","66-75",5,0.132
+2,"PDAC vs Non-Cancer","PCX139","Pancreatitis","56-65",9,0.332
+2,"PDAC vs Non-Cancer","PCX140","Benign","46-55",6,0.152
+2,"PDAC vs Non-Cancer","PCX141","Pancreatitis","56-65",6,0.088
+2,"PDAC vs Non-Cancer","PCX142","Pancreatitis","36-45",4,0.184
+2,"PDAC vs Non-Cancer","PCX143","IPMN","56-65",7,0.096
+2,"PDAC vs Non-Cancer","PCX144","Pancreatitis","36-45",7,0.272
+2,"PDAC vs Non-Cancer","PCX145","PDAC","76 or older",3,0.596
+2,"PDAC vs Non-Cancer","PCX146","PDAC","66-75",1,0.804
+2,"PDAC vs Non-Cancer","PCX147","PDAC","76 or older",6,0.62
+2,"PDAC vs Non-Cancer","PCX148","IPMN","76 or older",1,0.252
+2,"PDAC vs Non-Cancer","PCX149","Pancreatitis","46-55",1,0.12
+2,"PDAC vs Non-Cancer","PCX150","Pancreatitis","56-65",7,0.052
+2,"PDAC vs Non-Cancer","PCX151","Benign","66-75",7,0.024
+2,"PDAC vs Non-Cancer","PCX152","PDAC","66-75",9,0.336
+2,"PDAC vs Non-Cancer","PCX154","PDAC","56-65",4,0.784
+2,"PDAC vs Non-Cancer","PCX155","Benign","36-45",10,0.06
+3,"PDAC vs Non-Cancer","PCX1","Benign","66-75",5,0.792
+3,"PDAC vs Non-Cancer","PCX2","PDAC","76 or older",2,0.844
+3,"PDAC vs Non-Cancer","PCX4","PDAC","76 or older",10,0.752
+3,"PDAC vs Non-Cancer","PCX5","PDAC","56-65",1,0.744
+3,"PDAC vs Non-Cancer","PCX6","Benign","66-75",8,0.172
+3,"PDAC vs Non-Cancer","PCX7","Benign","46-55",2,0.2
+3,"PDAC vs Non-Cancer","PCX9","Pancreatitis","36-45",3,0.112
+3,"PDAC vs Non-Cancer","PCX10","Benign","66-75",6,0.336
+3,"PDAC vs Non-Cancer","PCX11","IPMN","76 or older",2,0.352
+3,"PDAC vs Non-Cancer","PCX12","Pancreatitis","46-55",4,0.132
+3,"PDAC vs Non-Cancer","PCX13","Pancreatitis","46-55",7,0.304
+3,"PDAC vs Non-Cancer","PCX14","PDAC","66-75",6,0.38
+3,"PDAC vs Non-Cancer","PCX15","Pancreatitis","56-65",5,0.388
+3,"PDAC vs Non-Cancer","PCX16","IPMN","56-65",8,0.152
+3,"PDAC vs Non-Cancer","PCX17","Pancreatitis","56-65",10,0.02
+3,"PDAC vs Non-Cancer","PCX18","PDAC","66-75",7,0.212
+3,"PDAC vs Non-Cancer","PCX19","Pancreatitis","46-55",4,0.312
+3,"PDAC vs Non-Cancer","PCX20","IPMN","66-75",5,0.228
+3,"PDAC vs Non-Cancer","PCX21","Pancreatitis","46-55",10,0.048
+3,"PDAC vs Non-Cancer","PCX22","Pancreatitis","56-65",8,0.016
+3,"PDAC vs Non-Cancer","PCX23","Pancreatitis","35 or younger",7,0.048
+3,"PDAC vs Non-Cancer","PCX24","Pancreatitis","46-55",4,0.004
+3,"PDAC vs Non-Cancer","PCX26","Benign","36-45",7,0.028
+3,"PDAC vs Non-Cancer","PCX27","IPMN","56-65",6,0
+3,"PDAC vs Non-Cancer","PCX28","Benign","35 or younger",9,0
+3,"PDAC vs Non-Cancer","PCX29","Benign","66-75",3,0.012
+3,"PDAC vs Non-Cancer","PCX30","Pancreatitis","76 or older",6,0.036
+3,"PDAC vs Non-Cancer","PCX31","Benign","66-75",9,0.228
+3,"PDAC vs Non-Cancer","PCX32","PDAC","66-75",3,0.548
+3,"PDAC vs Non-Cancer","PCX34","PDAC","56-65",9,0.224
+3,"PDAC vs Non-Cancer","PCX35","Pancreatitis","66-75",1,0.064
+3,"PDAC vs Non-Cancer","PCX36","Pancreatitis","66-75",8,0.004
+3,"PDAC vs Non-Cancer","PCX37","Benign","36-45",6,0.012
+3,"PDAC vs Non-Cancer","PCX38","Benign","46-55",5,0.036
+3,"PDAC vs Non-Cancer","PCX39","Benign","66-75",1,0.032
+3,"PDAC vs Non-Cancer","PCX40","Pancreatitis","36-45",10,0.124
+3,"PDAC vs Non-Cancer","PCX41","Benign","66-75",2,0
+3,"PDAC vs Non-Cancer","PCX42","Pancreatitis","56-65",10,0.148
+3,"PDAC vs Non-Cancer","PCX43","Benign","46-55",1,0.376
+3,"PDAC vs Non-Cancer","PCX44","IPMN","66-75",10,0.072
+3,"PDAC vs Non-Cancer","PCX45","Pancreatitis","35 or younger",5,0
+3,"PDAC vs Non-Cancer","PCX46","IPMN","66-75",5,0.6
+3,"PDAC vs Non-Cancer","PCX47","Pancreatitis","66-75",2,0.296
+3,"PDAC vs Non-Cancer","PCX48","Pancreatitis","66-75",5,0.084
+3,"PDAC vs Non-Cancer","PCX49","Benign","35 or younger",8,0.008
+3,"PDAC vs Non-Cancer","PCX50","Benign","66-75",3,0.028
+3,"PDAC vs Non-Cancer","PCX51","Benign","35 or younger",2,0.048
+3,"PDAC vs Non-Cancer","PCX52","IPMN","66-75",4,0.016
+3,"PDAC vs Non-Cancer","PCX54","IPMN","66-75",6,0.004
+3,"PDAC vs Non-Cancer","PCX55","Pancreatitis","56-65",10,0.264
+3,"PDAC vs Non-Cancer","PCX57","Pancreatitis","76 or older",8,0.036
+3,"PDAC vs Non-Cancer","PCX58","Pancreatitis","46-55",3,0.352
+3,"PDAC vs Non-Cancer","PCX59","Benign","66-75",9,0.284
+3,"PDAC vs Non-Cancer","PCX60","Benign","36-45",8,0.016
+3,"PDAC vs Non-Cancer","PCX62","Pancreatitis","46-55",7,0.196
+3,"PDAC vs Non-Cancer","PCX63","Pancreatitis","66-75",6,0.156
+3,"PDAC vs Non-Cancer","PCX64","Benign","76 or older",4,0.28
+3,"PDAC vs Non-Cancer","PCX65","Benign","46-55",7,0.004
+3,"PDAC vs Non-Cancer","PCX66","Benign","66-75",8,0.004
+3,"PDAC vs Non-Cancer","PCX67","IPMN","66-75",5,0.144
+3,"PDAC vs Non-Cancer","PCX68","Benign","35 or younger",10,0.032
+3,"PDAC vs Non-Cancer","PCX69","Pancreatitis","66-75",9,0.08
+3,"PDAC vs Non-Cancer","PCX70","Benign","66-75",10,0.16
+3,"PDAC vs Non-Cancer","PCX71","Pancreatitis","36-45",1,0.004
+3,"PDAC vs Non-Cancer","PCX72","PDAC","76 or older",8,0.58
+3,"PDAC vs Non-Cancer","PCX73","Benign","56-65",3,0.072
+3,"PDAC vs Non-Cancer","PCX74","PDAC","66-75",8,0.904
+3,"PDAC vs Non-Cancer","PCX75","Pancreatitis","35 or younger",9,0.248
+3,"PDAC vs Non-Cancer","PCX77","Benign","56-65",4,0.42
+3,"PDAC vs Non-Cancer","PCX78","Pancreatitis","66-75",1,0.212
+3,"PDAC vs Non-Cancer","PCX79","Benign","66-75",5,0.176
+3,"PDAC vs Non-Cancer","PCX81","Benign","36-45",4,0.064
+3,"PDAC vs Non-Cancer","PCX82","Pancreatitis","56-65",6,0.252
+3,"PDAC vs Non-Cancer","PCX83","Pancreatitis","66-75",10,0.172
+3,"PDAC vs Non-Cancer","PCX84","Benign","66-75",7,0.16
+3,"PDAC vs Non-Cancer","PCX85","Benign","36-45",9,0.072
+3,"PDAC vs Non-Cancer","PCX86","Pancreatitis","66-75",1,0.34
+3,"PDAC vs Non-Cancer","PCX87","Benign","46-55",7,0.016
+3,"PDAC vs Non-Cancer","PCX88","PDAC","66-75",9,0.796
+3,"PDAC vs Non-Cancer","PCX89","Benign","35 or younger",9,0.12
+3,"PDAC vs Non-Cancer","PCX90","Benign","46-55",3,0.136
+3,"PDAC vs Non-Cancer","PCX91","IPMN","76 or older",2,0.052
+3,"PDAC vs Non-Cancer","PCX92","Benign","36-45",2,0.176
+3,"PDAC vs Non-Cancer","PCX93","Pancreatitis","56-65",4,0.272
+3,"PDAC vs Non-Cancer","PCX94","Benign","46-55",3,0.056
+3,"PDAC vs Non-Cancer","PCX95","Benign","36-45",1,0.064
+3,"PDAC vs Non-Cancer","PCX96","Benign","36-45",1,0.044
+3,"PDAC vs Non-Cancer","PCX97","Benign","46-55",6,0.08
+3,"PDAC vs Non-Cancer","PCX98","IPMN","66-75",8,0.108
+3,"PDAC vs Non-Cancer","PCX99","Pancreatitis","66-75",3,0.372
+3,"PDAC vs Non-Cancer","PCX100","Pancreatitis","56-65",6,0.112
+3,"PDAC vs Non-Cancer","PCX101","PDAC","46-55",10,0.464
+3,"PDAC vs Non-Cancer","PCX102","Pancreatitis","66-75",2,0.272
+3,"PDAC vs Non-Cancer","PCX103","Pancreatitis","36-45",1,0.144
+3,"PDAC vs Non-Cancer","PCX104","Pancreatitis","36-45",7,0.3
+3,"PDAC vs Non-Cancer","PCX105","Benign","66-75",7,0.296
+3,"PDAC vs Non-Cancer","PCX106","PDAC","66-75",5,0.892
+3,"PDAC vs Non-Cancer","PCX107","Benign","56-65",8,0.052
+3,"PDAC vs Non-Cancer","PCX108","Pancreatitis","66-75",6,0.428
+3,"PDAC vs Non-Cancer","PCX109","Pancreatitis","36-45",3,0.188
+3,"PDAC vs Non-Cancer","PCX110","Benign","66-75",9,0.08
+3,"PDAC vs Non-Cancer","PCX111","Pancreatitis","46-55",7,0.1
+3,"PDAC vs Non-Cancer","PCX112","Pancreatitis","66-75",9,0.248
+3,"PDAC vs Non-Cancer","PCX113","Benign","56-65",3,0.112
+3,"PDAC vs Non-Cancer","PCX114","Pancreatitis","36-45",9,0.132
+3,"PDAC vs Non-Cancer","PCX115","Benign","56-65",7,0.164
+3,"PDAC vs Non-Cancer","PCX116","Benign","56-65",6,0.196
+3,"PDAC vs Non-Cancer","PCX117","Pancreatitis","46-55",4,0.1
+3,"PDAC vs Non-Cancer","PCX118","PDAC","66-75",7,0.396
+3,"PDAC vs Non-Cancer","PCX120","Pancreatitis","36-45",10,0.168
+3,"PDAC vs Non-Cancer","PCX121","PDAC","56-65",1,0.424
+3,"PDAC vs Non-Cancer","PCX122","Pancreatitis","36-45",5,0.056
+3,"PDAC vs Non-Cancer","PCX124","Benign","76 or older",4,0.02
+3,"PDAC vs Non-Cancer","PCX125","Pancreatitis","46-55",5,0.208
+3,"PDAC vs Non-Cancer","PCX126","IPMN","35 or younger",9,0.012
+3,"PDAC vs Non-Cancer","PCX127","Pancreatitis","36-45",3,0.1
+3,"PDAC vs Non-Cancer","PCX128","Pancreatitis","56-65",1,0.124
+3,"PDAC vs Non-Cancer","PCX129","Pancreatitis","66-75",10,0.168
+3,"PDAC vs Non-Cancer","PCX130","Pancreatitis","56-65",9,0.216
+3,"PDAC vs Non-Cancer","PCX131","PDAC","66-75",5,0.452
+3,"PDAC vs Non-Cancer","PCX132","IPMN","66-75",4,0.092
+3,"PDAC vs Non-Cancer","PCX133","Pancreatitis","56-65",8,0.112
+3,"PDAC vs Non-Cancer","PCX134","Pancreatitis","46-55",10,0.236
+3,"PDAC vs Non-Cancer","PCX135","Pancreatitis","66-75",7,0.284
+3,"PDAC vs Non-Cancer","PCX136","Benign","56-65",1,0.564
+3,"PDAC vs Non-Cancer","PCX137","Pancreatitis","56-65",3,0.056
+3,"PDAC vs Non-Cancer","PCX138","IPMN","66-75",2,0.148
+3,"PDAC vs Non-Cancer","PCX139","Pancreatitis","56-65",8,0.276
+3,"PDAC vs Non-Cancer","PCX140","Benign","46-55",2,0.112
+3,"PDAC vs Non-Cancer","PCX141","Pancreatitis","56-65",1,0.104
+3,"PDAC vs Non-Cancer","PCX142","Pancreatitis","36-45",3,0.156
+3,"PDAC vs Non-Cancer","PCX143","IPMN","56-65",2,0.064
+3,"PDAC vs Non-Cancer","PCX144","Pancreatitis","36-45",2,0.224
+3,"PDAC vs Non-Cancer","PCX145","PDAC","76 or older",2,0.608
+3,"PDAC vs Non-Cancer","PCX146","PDAC","66-75",6,0.84
+3,"PDAC vs Non-Cancer","PCX147","PDAC","76 or older",4,0.552
+3,"PDAC vs Non-Cancer","PCX148","IPMN","76 or older",2,0.216
+3,"PDAC vs Non-Cancer","PCX149","Pancreatitis","46-55",4,0.108
+3,"PDAC vs Non-Cancer","PCX150","Pancreatitis","56-65",5,0.028
+3,"PDAC vs Non-Cancer","PCX151","Benign","66-75",1,0.032
+3,"PDAC vs Non-Cancer","PCX152","PDAC","66-75",3,0.284
+3,"PDAC vs Non-Cancer","PCX154","PDAC","56-65",4,0.744
+3,"PDAC vs Non-Cancer","PCX155","Benign","36-45",6,0.072
+4,"PDAC vs Non-Cancer","PCX1","Benign","66-75",10,0.808
+4,"PDAC vs Non-Cancer","PCX2","PDAC","76 or older",9,0.828
+4,"PDAC vs Non-Cancer","PCX4","PDAC","76 or older",8,0.868
+4,"PDAC vs Non-Cancer","PCX5","PDAC","56-65",7,0.736
+4,"PDAC vs Non-Cancer","PCX6","Benign","66-75",5,0.192
+4,"PDAC vs Non-Cancer","PCX7","Benign","46-55",1,0.192
+4,"PDAC vs Non-Cancer","PCX9","Pancreatitis","36-45",3,0.152
+4,"PDAC vs Non-Cancer","PCX10","Benign","66-75",1,0.384
+4,"PDAC vs Non-Cancer","PCX11","IPMN","76 or older",4,0.236
+4,"PDAC vs Non-Cancer","PCX12","Pancreatitis","46-55",5,0.14
+4,"PDAC vs Non-Cancer","PCX13","Pancreatitis","46-55",8,0.284
+4,"PDAC vs Non-Cancer","PCX14","PDAC","66-75",8,0.432
+4,"PDAC vs Non-Cancer","PCX15","Pancreatitis","56-65",1,0.4
+4,"PDAC vs Non-Cancer","PCX16","IPMN","56-65",6,0.112
+4,"PDAC vs Non-Cancer","PCX17","Pancreatitis","56-65",10,0.012
+4,"PDAC vs Non-Cancer","PCX18","PDAC","66-75",10,0.244
+4,"PDAC vs Non-Cancer","PCX19","Pancreatitis","46-55",2,0.32
+4,"PDAC vs Non-Cancer","PCX20","IPMN","66-75",2,0.232
+4,"PDAC vs Non-Cancer","PCX21","Pancreatitis","46-55",2,0.06
+4,"PDAC vs Non-Cancer","PCX22","Pancreatitis","56-65",4,0.016
+4,"PDAC vs Non-Cancer","PCX23","Pancreatitis","35 or younger",1,0.06
+4,"PDAC vs Non-Cancer","PCX24","Pancreatitis","46-55",4,0
+4,"PDAC vs Non-Cancer","PCX26","Benign","36-45",5,0.024
+4,"PDAC vs Non-Cancer","PCX27","IPMN","56-65",7,0.012
+4,"PDAC vs Non-Cancer","PCX28","Benign","35 or younger",8,0.004
+4,"PDAC vs Non-Cancer","PCX29","Benign","66-75",4,0.004
+4,"PDAC vs Non-Cancer","PCX30","Pancreatitis","76 or older",1,0.084
+4,"PDAC vs Non-Cancer","PCX31","Benign","66-75",10,0.212
+4,"PDAC vs Non-Cancer","PCX32","PDAC","66-75",2,0.54
+4,"PDAC vs Non-Cancer","PCX34","PDAC","56-65",4,0.192
+4,"PDAC vs Non-Cancer","PCX35","Pancreatitis","66-75",2,0.048
+4,"PDAC vs Non-Cancer","PCX36","Pancreatitis","66-75",7,0
+4,"PDAC vs Non-Cancer","PCX37","Benign","36-45",8,0.016
+4,"PDAC vs Non-Cancer","PCX38","Benign","46-55",9,0.056
+4,"PDAC vs Non-Cancer","PCX39","Benign","66-75",5,0.028
+4,"PDAC vs Non-Cancer","PCX40","Pancreatitis","36-45",2,0.144
+4,"PDAC vs Non-Cancer","PCX41","Benign","66-75",7,0.008
+4,"PDAC vs Non-Cancer","PCX42","Pancreatitis","56-65",4,0.096
+4,"PDAC vs Non-Cancer","PCX43","Benign","46-55",9,0.412
+4,"PDAC vs Non-Cancer","PCX44","IPMN","66-75",4,0.048
+4,"PDAC vs Non-Cancer","PCX45","Pancreatitis","35 or younger",2,0
+4,"PDAC vs Non-Cancer","PCX46","IPMN","66-75",10,0.64
+4,"PDAC vs Non-Cancer","PCX47","Pancreatitis","66-75",4,0.288
+4,"PDAC vs Non-Cancer","PCX48","Pancreatitis","66-75",1,0.088
+4,"PDAC vs Non-Cancer","PCX49","Benign","35 or younger",2,0.004
+4,"PDAC vs Non-Cancer","PCX50","Benign","66-75",5,0.028
+4,"PDAC vs Non-Cancer","PCX51","Benign","35 or younger",3,0.032
+4,"PDAC vs Non-Cancer","PCX52","IPMN","66-75",9,0.02
+4,"PDAC vs Non-Cancer","PCX54","IPMN","66-75",9,0.004
+4,"PDAC vs Non-Cancer","PCX55","Pancreatitis","56-65",10,0.28
+4,"PDAC vs Non-Cancer","PCX57","Pancreatitis","76 or older",3,0.032
+4,"PDAC vs Non-Cancer","PCX58","Pancreatitis","46-55",10,0.436
+4,"PDAC vs Non-Cancer","PCX59","Benign","66-75",6,0.24
+4,"PDAC vs Non-Cancer","PCX60","Benign","36-45",9,0.024
+4,"PDAC vs Non-Cancer","PCX62","Pancreatitis","46-55",1,0.188
+4,"PDAC vs Non-Cancer","PCX63","Pancreatitis","66-75",5,0.192
+4,"PDAC vs Non-Cancer","PCX64","Benign","76 or older",10,0.244
+4,"PDAC vs Non-Cancer","PCX65","Benign","46-55",6,0.004
+4,"PDAC vs Non-Cancer","PCX66","Benign","66-75",7,0.012
+4,"PDAC vs Non-Cancer","PCX67","IPMN","66-75",4,0.096
+4,"PDAC vs Non-Cancer","PCX68","Benign","35 or younger",3,0.032
+4,"PDAC vs Non-Cancer","PCX69","Pancreatitis","66-75",3,0.096
+4,"PDAC vs Non-Cancer","PCX70","Benign","66-75",5,0.14
+4,"PDAC vs Non-Cancer","PCX71","Pancreatitis","36-45",1,0.02
+4,"PDAC vs Non-Cancer","PCX72","PDAC","76 or older",1,0.652
+4,"PDAC vs Non-Cancer","PCX73","Benign","56-65",6,0.096
+4,"PDAC vs Non-Cancer","PCX74","PDAC","66-75",10,0.86
+4,"PDAC vs Non-Cancer","PCX75","Pancreatitis","35 or younger",8,0.256
+4,"PDAC vs Non-Cancer","PCX77","Benign","56-65",9,0.436
+4,"PDAC vs Non-Cancer","PCX78","Pancreatitis","66-75",2,0.212
+4,"PDAC vs Non-Cancer","PCX79","Benign","66-75",6,0.148
+4,"PDAC vs Non-Cancer","PCX81","Benign","36-45",1,0.068
+4,"PDAC vs Non-Cancer","PCX82","Pancreatitis","56-65",3,0.336
+4,"PDAC vs Non-Cancer","PCX83","Pancreatitis","66-75",6,0.136
+4,"PDAC vs Non-Cancer","PCX84","Benign","66-75",3,0.152
+4,"PDAC vs Non-Cancer","PCX85","Benign","36-45",3,0.056
+4,"PDAC vs Non-Cancer","PCX86","Pancreatitis","66-75",5,0.252
+4,"PDAC vs Non-Cancer","PCX87","Benign","46-55",7,0.028
+4,"PDAC vs Non-Cancer","PCX88","PDAC","66-75",3,0.8
+4,"PDAC vs Non-Cancer","PCX89","Benign","35 or younger",10,0.152
+4,"PDAC vs Non-Cancer","PCX90","Benign","46-55",8,0.192
+4,"PDAC vs Non-Cancer","PCX91","IPMN","76 or older",9,0.076
+4,"PDAC vs Non-Cancer","PCX92","Benign","36-45",10,0.144
+4,"PDAC vs Non-Cancer","PCX93","Pancreatitis","56-65",8,0.26
+4,"PDAC vs Non-Cancer","PCX94","Benign","46-55",3,0.076
+4,"PDAC vs Non-Cancer","PCX95","Benign","36-45",3,0.092
+4,"PDAC vs Non-Cancer","PCX96","Benign","36-45",6,0.044
+4,"PDAC vs Non-Cancer","PCX97","Benign","46-55",2,0.052
+4,"PDAC vs Non-Cancer","PCX98","IPMN","66-75",2,0.108
+4,"PDAC vs Non-Cancer","PCX99","Pancreatitis","66-75",1,0.32
+4,"PDAC vs Non-Cancer","PCX100","Pancreatitis","56-65",8,0.136
+4,"PDAC vs Non-Cancer","PCX101","PDAC","46-55",5,0.52
+4,"PDAC vs Non-Cancer","PCX102","Pancreatitis","66-75",4,0.272
+4,"PDAC vs Non-Cancer","PCX103","Pancreatitis","36-45",8,0.18
+4,"PDAC vs Non-Cancer","PCX104","Pancreatitis","36-45",5,0.268
+4,"PDAC vs Non-Cancer","PCX105","Benign","66-75",1,0.364
+4,"PDAC vs Non-Cancer","PCX106","PDAC","66-75",2,0.812
+4,"PDAC vs Non-Cancer","PCX107","Benign","56-65",6,0.068
+4,"PDAC vs Non-Cancer","PCX108","Pancreatitis","66-75",4,0.424
+4,"PDAC vs Non-Cancer","PCX109","Pancreatitis","36-45",5,0.24
+4,"PDAC vs Non-Cancer","PCX110","Benign","66-75",9,0.112
+4,"PDAC vs Non-Cancer","PCX111","Pancreatitis","46-55",3,0.12
+4,"PDAC vs Non-Cancer","PCX112","Pancreatitis","66-75",9,0.244
+4,"PDAC vs Non-Cancer","PCX113","Benign","56-65",9,0.148
+4,"PDAC vs Non-Cancer","PCX114","Pancreatitis","36-45",9,0.172
+4,"PDAC vs Non-Cancer","PCX115","Benign","56-65",8,0.148
+4,"PDAC vs Non-Cancer","PCX116","Benign","56-65",2,0.116
+4,"PDAC vs Non-Cancer","PCX117","Pancreatitis","46-55",3,0.072
+4,"PDAC vs Non-Cancer","PCX118","PDAC","66-75",9,0.492
+4,"PDAC vs Non-Cancer","PCX120","Pancreatitis","36-45",6,0.22
+4,"PDAC vs Non-Cancer","PCX121","PDAC","56-65",3,0.44
+4,"PDAC vs Non-Cancer","PCX122","Pancreatitis","36-45",7,0.028
+4,"PDAC vs Non-Cancer","PCX124","Benign","76 or older",10,0.012
+4,"PDAC vs Non-Cancer","PCX125","Pancreatitis","46-55",8,0.156
+4,"PDAC vs Non-Cancer","PCX126","IPMN","35 or younger",1,0.016
+4,"PDAC vs Non-Cancer","PCX127","Pancreatitis","36-45",3,0.204
+4,"PDAC vs Non-Cancer","PCX128","Pancreatitis","56-65",4,0.08
+4,"PDAC vs Non-Cancer","PCX129","Pancreatitis","66-75",2,0.16
+4,"PDAC vs Non-Cancer","PCX130","Pancreatitis","56-65",4,0.172
+4,"PDAC vs Non-Cancer","PCX131","PDAC","66-75",6,0.468
+4,"PDAC vs Non-Cancer","PCX132","IPMN","66-75",7,0.092
+4,"PDAC vs Non-Cancer","PCX133","Pancreatitis","56-65",5,0.084
+4,"PDAC vs Non-Cancer","PCX134","Pancreatitis","46-55",1,0.316
+4,"PDAC vs Non-Cancer","PCX135","Pancreatitis","66-75",6,0.232
+4,"PDAC vs Non-Cancer","PCX136","Benign","56-65",6,0.484
+4,"PDAC vs Non-Cancer","PCX137","Pancreatitis","56-65",8,0.084
+4,"PDAC vs Non-Cancer","PCX138","IPMN","66-75",7,0.156
+4,"PDAC vs Non-Cancer","PCX139","Pancreatitis","56-65",10,0.3
+4,"PDAC vs Non-Cancer","PCX140","Benign","46-55",8,0.104
+4,"PDAC vs Non-Cancer","PCX141","Pancreatitis","56-65",7,0.12
+4,"PDAC vs Non-Cancer","PCX142","Pancreatitis","36-45",7,0.144
+4,"PDAC vs Non-Cancer","PCX143","IPMN","56-65",10,0.08
+4,"PDAC vs Non-Cancer","PCX144","Pancreatitis","36-45",7,0.248
+4,"PDAC vs Non-Cancer","PCX145","PDAC","76 or older",4,0.564
+4,"PDAC vs Non-Cancer","PCX146","PDAC","66-75",5,0.82
+4,"PDAC vs Non-Cancer","PCX147","PDAC","76 or older",7,0.584
+4,"PDAC vs Non-Cancer","PCX148","IPMN","76 or older",7,0.224
+4,"PDAC vs Non-Cancer","PCX149","Pancreatitis","46-55",6,0.108
+4,"PDAC vs Non-Cancer","PCX150","Pancreatitis","56-65",9,0.036
+4,"PDAC vs Non-Cancer","PCX151","Benign","66-75",2,0.008
+4,"PDAC vs Non-Cancer","PCX152","PDAC","66-75",6,0.36
+4,"PDAC vs Non-Cancer","PCX154","PDAC","56-65",1,0.768
+4,"PDAC vs Non-Cancer","PCX155","Benign","36-45",5,0.072
+5,"PDAC vs Non-Cancer","PCX1","Benign","66-75",6,0.852
+5,"PDAC vs Non-Cancer","PCX2","PDAC","76 or older",3,0.864
+5,"PDAC vs Non-Cancer","PCX4","PDAC","76 or older",1,0.84
+5,"PDAC vs Non-Cancer","PCX5","PDAC","56-65",10,0.72
+5,"PDAC vs Non-Cancer","PCX6","Benign","66-75",7,0.236
+5,"PDAC vs Non-Cancer","PCX7","Benign","46-55",7,0.284
+5,"PDAC vs Non-Cancer","PCX9","Pancreatitis","36-45",9,0.2
+5,"PDAC vs Non-Cancer","PCX10","Benign","66-75",5,0.36
+5,"PDAC vs Non-Cancer","PCX11","IPMN","76 or older",1,0.396
+5,"PDAC vs Non-Cancer","PCX12","Pancreatitis","46-55",5,0.152
+5,"PDAC vs Non-Cancer","PCX13","Pancreatitis","46-55",4,0.272
+5,"PDAC vs Non-Cancer","PCX14","PDAC","66-75",3,0.46
+5,"PDAC vs Non-Cancer","PCX15","Pancreatitis","56-65",1,0.384
+5,"PDAC vs Non-Cancer","PCX16","IPMN","56-65",9,0.128
+5,"PDAC vs Non-Cancer","PCX17","Pancreatitis","56-65",3,0.012
+5,"PDAC vs Non-Cancer","PCX18","PDAC","66-75",6,0.24
+5,"PDAC vs Non-Cancer","PCX19","Pancreatitis","46-55",8,0.352
+5,"PDAC vs Non-Cancer","PCX20","IPMN","66-75",8,0.256
+5,"PDAC vs Non-Cancer","PCX21","Pancreatitis","46-55",7,0.076
+5,"PDAC vs Non-Cancer","PCX22","Pancreatitis","56-65",3,0.008
+5,"PDAC vs Non-Cancer","PCX23","Pancreatitis","35 or younger",6,0.036
+5,"PDAC vs Non-Cancer","PCX24","Pancreatitis","46-55",6,0.004
+5,"PDAC vs Non-Cancer","PCX26","Benign","36-45",6,0.012
+5,"PDAC vs Non-Cancer","PCX27","IPMN","56-65",1,0.02
+5,"PDAC vs Non-Cancer","PCX28","Benign","35 or younger",7,0.012
+5,"PDAC vs Non-Cancer","PCX29","Benign","66-75",3,0.008
+5,"PDAC vs Non-Cancer","PCX30","Pancreatitis","76 or older",6,0.024
+5,"PDAC vs Non-Cancer","PCX31","Benign","66-75",2,0.328
+5,"PDAC vs Non-Cancer","PCX32","PDAC","66-75",7,0.484
+5,"PDAC vs Non-Cancer","PCX34","PDAC","56-65",6,0.216
+5,"PDAC vs Non-Cancer","PCX35","Pancreatitis","66-75",4,0.068
+5,"PDAC vs Non-Cancer","PCX36","Pancreatitis","66-75",7,0
+5,"PDAC vs Non-Cancer","PCX37","Benign","36-45",10,0.004
+5,"PDAC vs Non-Cancer","PCX38","Benign","46-55",1,0.076
+5,"PDAC vs Non-Cancer","PCX39","Benign","66-75",4,0.028
+5,"PDAC vs Non-Cancer","PCX40","Pancreatitis","36-45",6,0.096
+5,"PDAC vs Non-Cancer","PCX41","Benign","66-75",5,0
+5,"PDAC vs Non-Cancer","PCX42","Pancreatitis","56-65",3,0.096
+5,"PDAC vs Non-Cancer","PCX43","Benign","46-55",10,0.364
+5,"PDAC vs Non-Cancer","PCX44","IPMN","66-75",3,0.064
+5,"PDAC vs Non-Cancer","PCX45","Pancreatitis","35 or younger",6,0.012
+5,"PDAC vs Non-Cancer","PCX46","IPMN","66-75",6,0.576
+5,"PDAC vs Non-Cancer","PCX47","Pancreatitis","66-75",8,0.276
+5,"PDAC vs Non-Cancer","PCX48","Pancreatitis","66-75",10,0.096
+5,"PDAC vs Non-Cancer","PCX49","Benign","35 or younger",4,0.008
+5,"PDAC vs Non-Cancer","PCX50","Benign","66-75",5,0.068
+5,"PDAC vs Non-Cancer","PCX51","Benign","35 or younger",10,0.028
+5,"PDAC vs Non-Cancer","PCX52","IPMN","66-75",2,0.028
+5,"PDAC vs Non-Cancer","PCX54","IPMN","66-75",8,0.004
+5,"PDAC vs Non-Cancer","PCX55","Pancreatitis","56-65",10,0.312
+5,"PDAC vs Non-Cancer","PCX57","Pancreatitis","76 or older",1,0.016
+5,"PDAC vs Non-Cancer","PCX58","Pancreatitis","46-55",6,0.436
+5,"PDAC vs Non-Cancer","PCX59","Benign","66-75",10,0.264
+5,"PDAC vs Non-Cancer","PCX60","Benign","36-45",1,0.016
+5,"PDAC vs Non-Cancer","PCX62","Pancreatitis","46-55",2,0.18
+5,"PDAC vs Non-Cancer","PCX63","Pancreatitis","66-75",7,0.232
+5,"PDAC vs Non-Cancer","PCX64","Benign","76 or older",10,0.292
+5,"PDAC vs Non-Cancer","PCX65","Benign","46-55",6,0
+5,"PDAC vs Non-Cancer","PCX66","Benign","66-75",2,0.02
+5,"PDAC vs Non-Cancer","PCX67","IPMN","66-75",10,0.128
+5,"PDAC vs Non-Cancer","PCX68","Benign","35 or younger",5,0.028
+5,"PDAC vs Non-Cancer","PCX69","Pancreatitis","66-75",1,0.148
+5,"PDAC vs Non-Cancer","PCX70","Benign","66-75",1,0.124
+5,"PDAC vs Non-Cancer","PCX71","Pancreatitis","36-45",9,0.004
+5,"PDAC vs Non-Cancer","PCX72","PDAC","76 or older",8,0.58
+5,"PDAC vs Non-Cancer","PCX73","Benign","56-65",4,0.112
+5,"PDAC vs Non-Cancer","PCX74","PDAC","66-75",9,0.872
+5,"PDAC vs Non-Cancer","PCX75","Pancreatitis","35 or younger",3,0.208
+5,"PDAC vs Non-Cancer","PCX77","Benign","56-65",8,0.376
+5,"PDAC vs Non-Cancer","PCX78","Pancreatitis","66-75",4,0.204
+5,"PDAC vs Non-Cancer","PCX79","Benign","66-75",5,0.144
+5,"PDAC vs Non-Cancer","PCX81","Benign","36-45",3,0.088
+5,"PDAC vs Non-Cancer","PCX82","Pancreatitis","56-65",3,0.332
+5,"PDAC vs Non-Cancer","PCX83","Pancreatitis","66-75",8,0.14
+5,"PDAC vs Non-Cancer","PCX84","Benign","66-75",8,0.12
+5,"PDAC vs Non-Cancer","PCX85","Benign","36-45",2,0.072
+5,"PDAC vs Non-Cancer","PCX86","Pancreatitis","66-75",2,0.256
+5,"PDAC vs Non-Cancer","PCX87","Benign","46-55",2,0.032
+5,"PDAC vs Non-Cancer","PCX88","PDAC","66-75",4,0.804
+5,"PDAC vs Non-Cancer","PCX89","Benign","35 or younger",7,0.22
+5,"PDAC vs Non-Cancer","PCX90","Benign","46-55",7,0.12
+5,"PDAC vs Non-Cancer","PCX91","IPMN","76 or older",1,0.06
+5,"PDAC vs Non-Cancer","PCX92","Benign","36-45",7,0.224
+5,"PDAC vs Non-Cancer","PCX93","Pancreatitis","56-65",6,0.212
+5,"PDAC vs Non-Cancer","PCX94","Benign","46-55",9,0.044
+5,"PDAC vs Non-Cancer","PCX95","Benign","36-45",5,0.06
+5,"PDAC vs Non-Cancer","PCX96","Benign","36-45",7,0.072
+5,"PDAC vs Non-Cancer","PCX97","Benign","46-55",4,0.112
+5,"PDAC vs Non-Cancer","PCX98","IPMN","66-75",10,0.136
+5,"PDAC vs Non-Cancer","PCX99","Pancreatitis","66-75",9,0.332
+5,"PDAC vs Non-Cancer","PCX100","Pancreatitis","56-65",5,0.092
+5,"PDAC vs Non-Cancer","PCX101","PDAC","46-55",2,0.54
+5,"PDAC vs Non-Cancer","PCX102","Pancreatitis","66-75",10,0.324
+5,"PDAC vs Non-Cancer","PCX103","Pancreatitis","36-45",5,0.14
+5,"PDAC vs Non-Cancer","PCX104","Pancreatitis","36-45",9,0.276
+5,"PDAC vs Non-Cancer","PCX105","Benign","66-75",4,0.404
+5,"PDAC vs Non-Cancer","PCX106","PDAC","66-75",9,0.848
+5,"PDAC vs Non-Cancer","PCX107","Benign","56-65",3,0.084
+5,"PDAC vs Non-Cancer","PCX108","Pancreatitis","66-75",3,0.444
+5,"PDAC vs Non-Cancer","PCX109","Pancreatitis","36-45",7,0.272
+5,"PDAC vs Non-Cancer","PCX110","Benign","66-75",2,0.108
+5,"PDAC vs Non-Cancer","PCX111","Pancreatitis","46-55",7,0.156
+5,"PDAC vs Non-Cancer","PCX112","Pancreatitis","66-75",8,0.204
+5,"PDAC vs Non-Cancer","PCX113","Benign","56-65",8,0.164
+5,"PDAC vs Non-Cancer","PCX114","Pancreatitis","36-45",1,0.136
+5,"PDAC vs Non-Cancer","PCX115","Benign","56-65",3,0.112
+5,"PDAC vs Non-Cancer","PCX116","Benign","56-65",4,0.16
+5,"PDAC vs Non-Cancer","PCX117","Pancreatitis","46-55",10,0.096
+5,"PDAC vs Non-Cancer","PCX118","PDAC","66-75",10,0.5
+5,"PDAC vs Non-Cancer","PCX120","Pancreatitis","36-45",9,0.244
+5,"PDAC vs Non-Cancer","PCX121","PDAC","56-65",8,0.436
+5,"PDAC vs Non-Cancer","PCX122","Pancreatitis","36-45",2,0.048
+5,"PDAC vs Non-Cancer","PCX124","Benign","76 or older",2,0.016
+5,"PDAC vs Non-Cancer","PCX125","Pancreatitis","46-55",5,0.148
+5,"PDAC vs Non-Cancer","PCX126","IPMN","35 or younger",4,0.024
+5,"PDAC vs Non-Cancer","PCX127","Pancreatitis","36-45",3,0.164
+5,"PDAC vs Non-Cancer","PCX128","Pancreatitis","56-65",9,0.08
+5,"PDAC vs Non-Cancer","PCX129","Pancreatitis","66-75",4,0.212
+5,"PDAC vs Non-Cancer","PCX130","Pancreatitis","56-65",2,0.196
+5,"PDAC vs Non-Cancer","PCX131","PDAC","66-75",5,0.492
+5,"PDAC vs Non-Cancer","PCX132","IPMN","66-75",8,0.092
+5,"PDAC vs Non-Cancer","PCX133","Pancreatitis","56-65",5,0.06
+5,"PDAC vs Non-Cancer","PCX134","Pancreatitis","46-55",2,0.336
+5,"PDAC vs Non-Cancer","PCX135","Pancreatitis","66-75",9,0.304
+5,"PDAC vs Non-Cancer","PCX136","Benign","56-65",10,0.532
+5,"PDAC vs Non-Cancer","PCX137","Pancreatitis","56-65",9,0.092
+5,"PDAC vs Non-Cancer","PCX138","IPMN","66-75",8,0.2
+5,"PDAC vs Non-Cancer","PCX139","Pancreatitis","56-65",1,0.292
+5,"PDAC vs Non-Cancer","PCX140","Benign","46-55",5,0.12
+5,"PDAC vs Non-Cancer","PCX141","Pancreatitis","56-65",9,0.124
+5,"PDAC vs Non-Cancer","PCX142","Pancreatitis","36-45",6,0.132
+5,"PDAC vs Non-Cancer","PCX143","IPMN","56-65",1,0.052
+5,"PDAC vs Non-Cancer","PCX144","Pancreatitis","36-45",2,0.268
+5,"PDAC vs Non-Cancer","PCX145","PDAC","76 or older",5,0.604
+5,"PDAC vs Non-Cancer","PCX146","PDAC","66-75",7,0.808
+5,"PDAC vs Non-Cancer","PCX147","PDAC","76 or older",1,0.64
+5,"PDAC vs Non-Cancer","PCX148","IPMN","76 or older",8,0.136
+5,"PDAC vs Non-Cancer","PCX149","Pancreatitis","46-55",1,0.12
+5,"PDAC vs Non-Cancer","PCX150","Pancreatitis","56-65",4,0.028
+5,"PDAC vs Non-Cancer","PCX151","Benign","66-75",3,0.016
+5,"PDAC vs Non-Cancer","PCX152","PDAC","66-75",2,0.36
+5,"PDAC vs Non-Cancer","PCX154","PDAC","56-65",4,0.74
+5,"PDAC vs Non-Cancer","PCX155","Benign","36-45",9,0.064
+1,"PDAC vs All","PCX1","Benign","66-75",8,0.744
+1,"PDAC vs All","PCX2","PDAC","76 or older",9,0.852
+1,"PDAC vs All","PCX3","Other Cancer","66-75",9,0.308
+1,"PDAC vs All","PCX4","PDAC","76 or older",4,0.816
+1,"PDAC vs All","PCX5","PDAC","56-65",2,0.664
+1,"PDAC vs All","PCX6","Benign","66-75",3,0.16
+1,"PDAC vs All","PCX7","Benign","46-55",4,0.24
+1,"PDAC vs All","PCX9","Pancreatitis","36-45",1,0.156
+1,"PDAC vs All","PCX10","Benign","66-75",7,0.348
+1,"PDAC vs All","PCX11","IPMN","76 or older",5,0.328
+1,"PDAC vs All","PCX12","Pancreatitis","46-55",1,0.148
+1,"PDAC vs All","PCX13","Pancreatitis","46-55",6,0.2
+1,"PDAC vs All","PCX14","PDAC","66-75",6,0.448
+1,"PDAC vs All","PCX15","Pancreatitis","56-65",4,0.34
+1,"PDAC vs All","PCX16","IPMN","56-65",10,0.144
+1,"PDAC vs All","PCX17","Pancreatitis","56-65",4,0.016
+1,"PDAC vs All","PCX18","PDAC","66-75",1,0.316
+1,"PDAC vs All","PCX19","Pancreatitis","46-55",7,0.264
+1,"PDAC vs All","PCX20","IPMN","66-75",3,0.192
+1,"PDAC vs All","PCX21","Pancreatitis","46-55",9,0.036
+1,"PDAC vs All","PCX22","Pancreatitis","56-65",7,0.012
+1,"PDAC vs All","PCX23","Pancreatitis","35 or younger",7,0.056
+1,"PDAC vs All","PCX24","Pancreatitis","46-55",5,0
+1,"PDAC vs All","PCX25","Other Cancer","66-75",9,0.172
+1,"PDAC vs All","PCX26","Benign","36-45",3,0.016
+1,"PDAC vs All","PCX27","IPMN","56-65",1,0.016
+1,"PDAC vs All","PCX28","Benign","35 or younger",7,0
+1,"PDAC vs All","PCX29","Benign","66-75",4,0.008
+1,"PDAC vs All","PCX30","Pancreatitis","76 or older",5,0.044
+1,"PDAC vs All","PCX31","Benign","66-75",5,0.212
+1,"PDAC vs All","PCX32","PDAC","66-75",2,0.488
+1,"PDAC vs All","PCX33","Other Cancer","56-65",4,0.024
+1,"PDAC vs All","PCX34","PDAC","56-65",7,0.192
+1,"PDAC vs All","PCX35","Pancreatitis","66-75",9,0.048
+1,"PDAC vs All","PCX36","Pancreatitis","66-75",3,0.004
+1,"PDAC vs All","PCX37","Benign","36-45",4,0.008
+1,"PDAC vs All","PCX38","Benign","46-55",5,0.044
+1,"PDAC vs All","PCX39","Benign","66-75",10,0.052
+1,"PDAC vs All","PCX40","Pancreatitis","36-45",2,0.092
+1,"PDAC vs All","PCX41","Benign","66-75",2,0.012
+1,"PDAC vs All","PCX42","Pancreatitis","56-65",8,0.096
+1,"PDAC vs All","PCX43","Benign","46-55",10,0.336
+1,"PDAC vs All","PCX44","IPMN","66-75",8,0.076
+1,"PDAC vs All","PCX45","Pancreatitis","35 or younger",9,0.004
+1,"PDAC vs All","PCX46","IPMN","66-75",8,0.616
+1,"PDAC vs All","PCX47","Pancreatitis","66-75",7,0.188
+1,"PDAC vs All","PCX48","Pancreatitis","66-75",3,0.092
+1,"PDAC vs All","PCX49","Benign","35 or younger",10,0.008
+1,"PDAC vs All","PCX50","Benign","66-75",6,0.02
+1,"PDAC vs All","PCX51","Benign","35 or younger",5,0.036
+1,"PDAC vs All","PCX52","IPMN","66-75",4,0.016
+1,"PDAC vs All","PCX53","Other Cancer","56-65",9,0.02
+1,"PDAC vs All","PCX54","IPMN","66-75",2,0
+1,"PDAC vs All","PCX55","Pancreatitis","56-65",3,0.18
+1,"PDAC vs All","PCX57","Pancreatitis","76 or older",6,0.044
+1,"PDAC vs All","PCX58","Pancreatitis","46-55",4,0.388
+1,"PDAC vs All","PCX59","Benign","66-75",2,0.216
+1,"PDAC vs All","PCX60","Benign","36-45",10,0.02
+1,"PDAC vs All","PCX61","Other Cancer","46-55",2,0.088
+1,"PDAC vs All","PCX62","Pancreatitis","46-55",5,0.152
+1,"PDAC vs All","PCX63","Pancreatitis","66-75",8,0.18
+1,"PDAC vs All","PCX64","Benign","76 or older",2,0.228
+1,"PDAC vs All","PCX65","Benign","46-55",8,0.008
+1,"PDAC vs All","PCX66","Benign","66-75",5,0.024
+1,"PDAC vs All","PCX67","IPMN","66-75",10,0.116
+1,"PDAC vs All","PCX68","Benign","35 or younger",6,0.028
+1,"PDAC vs All","PCX69","Pancreatitis","66-75",3,0.084
+1,"PDAC vs All","PCX70","Benign","66-75",3,0.164
+1,"PDAC vs All","PCX71","Pancreatitis","36-45",8,0.024
+1,"PDAC vs All","PCX72","PDAC","76 or older",9,0.608
+1,"PDAC vs All","PCX73","Benign","56-65",3,0.108
+1,"PDAC vs All","PCX74","PDAC","66-75",5,0.852
+1,"PDAC vs All","PCX75","Pancreatitis","35 or younger",9,0.268
+1,"PDAC vs All","PCX76","Other Cancer","35 or younger",2,0.04
+1,"PDAC vs All","PCX77","Benign","56-65",7,0.432
+1,"PDAC vs All","PCX78","Pancreatitis","66-75",8,0.168
+1,"PDAC vs All","PCX79","Benign","66-75",2,0.144
+1,"PDAC vs All","PCX80","Other Cancer","46-55",4,0.184
+1,"PDAC vs All","PCX81","Benign","36-45",1,0.064
+1,"PDAC vs All","PCX82","Pancreatitis","56-65",6,0.2
+1,"PDAC vs All","PCX83","Pancreatitis","66-75",1,0.172
+1,"PDAC vs All","PCX84","Benign","66-75",10,0.12
+1,"PDAC vs All","PCX85","Benign","36-45",7,0.088
+1,"PDAC vs All","PCX86","Pancreatitis","66-75",9,0.296
+1,"PDAC vs All","PCX87","Benign","46-55",9,0.012
+1,"PDAC vs All","PCX88","PDAC","66-75",10,0.788
+1,"PDAC vs All","PCX89","Benign","35 or younger",1,0.192
+1,"PDAC vs All","PCX90","Benign","46-55",9,0.148
+1,"PDAC vs All","PCX91","IPMN","76 or older",4,0.056
+1,"PDAC vs All","PCX92","Benign","36-45",10,0.216
+1,"PDAC vs All","PCX93","Pancreatitis","56-65",6,0.228
+1,"PDAC vs All","PCX94","Benign","46-55",6,0.06
+1,"PDAC vs All","PCX95","Benign","36-45",1,0.152
+1,"PDAC vs All","PCX96","Benign","36-45",10,0.036
+1,"PDAC vs All","PCX97","Benign","46-55",5,0.048
+1,"PDAC vs All","PCX98","IPMN","66-75",6,0.132
+1,"PDAC vs All","PCX99","Pancreatitis","66-75",8,0.376
+1,"PDAC vs All","PCX100","Pancreatitis","56-65",5,0.088
+1,"PDAC vs All","PCX101","PDAC","46-55",1,0.56
+1,"PDAC vs All","PCX102","Pancreatitis","66-75",1,0.312
+1,"PDAC vs All","PCX103","Pancreatitis","36-45",10,0.192
+1,"PDAC vs All","PCX104","Pancreatitis","36-45",1,0.272
+1,"PDAC vs All","PCX105","Benign","66-75",3,0.344
+1,"PDAC vs All","PCX106","PDAC","66-75",8,0.848
+1,"PDAC vs All","PCX107","Benign","56-65",5,0.068
+1,"PDAC vs All","PCX108","Pancreatitis","66-75",6,0.444
+1,"PDAC vs All","PCX109","Pancreatitis","36-45",8,0.236
+1,"PDAC vs All","PCX110","Benign","66-75",2,0.056
+1,"PDAC vs All","PCX111","Pancreatitis","46-55",7,0.08
+1,"PDAC vs All","PCX112","Pancreatitis","66-75",7,0.22
+1,"PDAC vs All","PCX113","Benign","56-65",3,0.156
+1,"PDAC vs All","PCX114","Pancreatitis","36-45",7,0.112
+1,"PDAC vs All","PCX115","Benign","56-65",6,0.104
+1,"PDAC vs All","PCX116","Benign","56-65",9,0.144
+1,"PDAC vs All","PCX117","Pancreatitis","46-55",3,0.14
+1,"PDAC vs All","PCX118","PDAC","66-75",3,0.368
+1,"PDAC vs All","PCX119","Other Cancer","36-45",1,0.144
+1,"PDAC vs All","PCX120","Pancreatitis","36-45",8,0.204
+1,"PDAC vs All","PCX121","PDAC","56-65",3,0.428
+1,"PDAC vs All","PCX122","Pancreatitis","36-45",3,0.052
+1,"PDAC vs All","PCX123","Other Cancer","66-75",4,0.072
+1,"PDAC vs All","PCX124","Benign","76 or older",6,0.012
+1,"PDAC vs All","PCX125","Pancreatitis","46-55",8,0.184
+1,"PDAC vs All","PCX126","IPMN","35 or younger",9,0.008
+1,"PDAC vs All","PCX127","Pancreatitis","36-45",5,0.132
+1,"PDAC vs All","PCX128","Pancreatitis","56-65",6,0.112
+1,"PDAC vs All","PCX129","Pancreatitis","66-75",10,0.156
+1,"PDAC vs All","PCX130","Pancreatitis","56-65",2,0.224
+1,"PDAC vs All","PCX131","PDAC","66-75",7,0.46
+1,"PDAC vs All","PCX132","IPMN","66-75",1,0.1
+1,"PDAC vs All","PCX133","Pancreatitis","56-65",1,0.084
+1,"PDAC vs All","PCX134","Pancreatitis","46-55",7,0.272
+1,"PDAC vs All","PCX135","Pancreatitis","66-75",4,0.24
+1,"PDAC vs All","PCX136","Benign","56-65",6,0.428
+1,"PDAC vs All","PCX137","Pancreatitis","56-65",1,0.08
+1,"PDAC vs All","PCX138","IPMN","66-75",10,0.116
+1,"PDAC vs All","PCX139","Pancreatitis","56-65",2,0.3
+1,"PDAC vs All","PCX140","Benign","46-55",2,0.132
+1,"PDAC vs All","PCX141","Pancreatitis","56-65",8,0.132
+1,"PDAC vs All","PCX142","Pancreatitis","36-45",2,0.1
+1,"PDAC vs All","PCX143","IPMN","56-65",9,0.076
+1,"PDAC vs All","PCX144","Pancreatitis","36-45",5,0.24
+1,"PDAC vs All","PCX145","PDAC","76 or older",8,0.592
+1,"PDAC vs All","PCX146","PDAC","66-75",4,0.832
+1,"PDAC vs All","PCX147","PDAC","76 or older",10,0.612
+1,"PDAC vs All","PCX148","IPMN","76 or older",1,0.152
+1,"PDAC vs All","PCX149","Pancreatitis","46-55",4,0.08
+1,"PDAC vs All","PCX150","Pancreatitis","56-65",2,0.02
+1,"PDAC vs All","PCX151","Benign","66-75",3,0.008
+1,"PDAC vs All","PCX152","PDAC","66-75",6,0.3
+1,"PDAC vs All","PCX153","Other Cancer","36-45",7,0.02
+1,"PDAC vs All","PCX154","PDAC","56-65",5,0.756
+1,"PDAC vs All","PCX155","Benign","36-45",10,0.048
+2,"PDAC vs All","PCX1","Benign","66-75",5,0.86
+2,"PDAC vs All","PCX2","PDAC","76 or older",10,0.896
+2,"PDAC vs All","PCX3","Other Cancer","66-75",6,0.332
+2,"PDAC vs All","PCX4","PDAC","76 or older",9,0.828
+2,"PDAC vs All","PCX5","PDAC","56-65",7,0.664
+2,"PDAC vs All","PCX6","Benign","66-75",7,0.092
+2,"PDAC vs All","PCX7","Benign","46-55",3,0.22
+2,"PDAC vs All","PCX9","Pancreatitis","36-45",5,0.172
+2,"PDAC vs All","PCX10","Benign","66-75",1,0.34
+2,"PDAC vs All","PCX11","IPMN","76 or older",10,0.34
+2,"PDAC vs All","PCX12","Pancreatitis","46-55",5,0.156
+2,"PDAC vs All","PCX13","Pancreatitis","46-55",5,0.28
+2,"PDAC vs All","PCX14","PDAC","66-75",5,0.432
+2,"PDAC vs All","PCX15","Pancreatitis","56-65",3,0.364
+2,"PDAC vs All","PCX16","IPMN","56-65",8,0.112
+2,"PDAC vs All","PCX17","Pancreatitis","56-65",10,0.008
+2,"PDAC vs All","PCX18","PDAC","66-75",8,0.256
+2,"PDAC vs All","PCX19","Pancreatitis","46-55",6,0.272
+2,"PDAC vs All","PCX20","IPMN","66-75",7,0.22
+2,"PDAC vs All","PCX21","Pancreatitis","46-55",5,0.048
+2,"PDAC vs All","PCX22","Pancreatitis","56-65",5,0.008
+2,"PDAC vs All","PCX23","Pancreatitis","35 or younger",3,0.04
+2,"PDAC vs All","PCX24","Pancreatitis","46-55",8,0.004
+2,"PDAC vs All","PCX25","Other Cancer","66-75",3,0.172
+2,"PDAC vs All","PCX26","Benign","36-45",3,0.004
+2,"PDAC vs All","PCX27","IPMN","56-65",4,0.012
+2,"PDAC vs All","PCX28","Benign","35 or younger",5,0.012
+2,"PDAC vs All","PCX29","Benign","66-75",10,0.02
+2,"PDAC vs All","PCX30","Pancreatitis","76 or older",3,0.016
+2,"PDAC vs All","PCX31","Benign","66-75",8,0.192
+2,"PDAC vs All","PCX32","PDAC","66-75",4,0.508
+2,"PDAC vs All","PCX33","Other Cancer","56-65",2,0.024
+2,"PDAC vs All","PCX34","PDAC","56-65",2,0.152
+2,"PDAC vs All","PCX35","Pancreatitis","66-75",10,0.036
+2,"PDAC vs All","PCX36","Pancreatitis","66-75",6,0
+2,"PDAC vs All","PCX37","Benign","36-45",5,0.012
+2,"PDAC vs All","PCX38","Benign","46-55",2,0.02
+2,"PDAC vs All","PCX39","Benign","66-75",2,0.028
+2,"PDAC vs All","PCX40","Pancreatitis","36-45",3,0.132
+2,"PDAC vs All","PCX41","Benign","66-75",9,0.008
+2,"PDAC vs All","PCX42","Pancreatitis","56-65",2,0.116
+2,"PDAC vs All","PCX43","Benign","46-55",8,0.336
+2,"PDAC vs All","PCX44","IPMN","66-75",9,0.08
+2,"PDAC vs All","PCX45","Pancreatitis","35 or younger",4,0
+2,"PDAC vs All","PCX46","IPMN","66-75",2,0.64
+2,"PDAC vs All","PCX47","Pancreatitis","66-75",2,0.364
+2,"PDAC vs All","PCX48","Pancreatitis","66-75",7,0.072
+2,"PDAC vs All","PCX49","Benign","35 or younger",4,0
+2,"PDAC vs All","PCX50","Benign","66-75",1,0.048
+2,"PDAC vs All","PCX51","Benign","35 or younger",7,0.024
+2,"PDAC vs All","PCX52","IPMN","66-75",8,0.016
+2,"PDAC vs All","PCX53","Other Cancer","56-65",8,0.028
+2,"PDAC vs All","PCX54","IPMN","66-75",9,0
+2,"PDAC vs All","PCX55","Pancreatitis","56-65",9,0.204
+2,"PDAC vs All","PCX57","Pancreatitis","76 or older",4,0.024
+2,"PDAC vs All","PCX58","Pancreatitis","46-55",8,0.332
+2,"PDAC vs All","PCX59","Benign","66-75",6,0.248
+2,"PDAC vs All","PCX60","Benign","36-45",6,0.016
+2,"PDAC vs All","PCX61","Other Cancer","46-55",7,0.068
+2,"PDAC vs All","PCX62","Pancreatitis","46-55",1,0.208
+2,"PDAC vs All","PCX63","Pancreatitis","66-75",7,0.208
+2,"PDAC vs All","PCX64","Benign","76 or older",1,0.276
+2,"PDAC vs All","PCX65","Benign","46-55",7,0
+2,"PDAC vs All","PCX66","Benign","66-75",4,0.008
+2,"PDAC vs All","PCX67","IPMN","66-75",10,0.06
+2,"PDAC vs All","PCX68","Benign","35 or younger",8,0.032
+2,"PDAC vs All","PCX69","Pancreatitis","66-75",8,0.092
+2,"PDAC vs All","PCX70","Benign","66-75",1,0.176
+2,"PDAC vs All","PCX71","Pancreatitis","36-45",7,0.032
+2,"PDAC vs All","PCX72","PDAC","76 or older",2,0.58
+2,"PDAC vs All","PCX73","Benign","56-65",10,0.088
+2,"PDAC vs All","PCX74","PDAC","66-75",6,0.844
+2,"PDAC vs All","PCX75","Pancreatitis","35 or younger",10,0.268
+2,"PDAC vs All","PCX76","Other Cancer","35 or younger",3,0.06
+2,"PDAC vs All","PCX77","Benign","56-65",1,0.464
+2,"PDAC vs All","PCX78","Pancreatitis","66-75",5,0.16
+2,"PDAC vs All","PCX79","Benign","66-75",3,0.176
+2,"PDAC vs All","PCX80","Other Cancer","46-55",5,0.1
+2,"PDAC vs All","PCX81","Benign","36-45",4,0.044
+2,"PDAC vs All","PCX82","Pancreatitis","56-65",9,0.192
+2,"PDAC vs All","PCX83","Pancreatitis","66-75",1,0.144
+2,"PDAC vs All","PCX84","Benign","66-75",2,0.088
+2,"PDAC vs All","PCX85","Benign","36-45",6,0.1
+2,"PDAC vs All","PCX86","Pancreatitis","66-75",1,0.296
+2,"PDAC vs All","PCX87","Benign","46-55",5,0.056
+2,"PDAC vs All","PCX88","PDAC","66-75",1,0.784
+2,"PDAC vs All","PCX89","Benign","35 or younger",9,0.148
+2,"PDAC vs All","PCX90","Benign","46-55",9,0.16
+2,"PDAC vs All","PCX91","IPMN","76 or older",3,0.064
+2,"PDAC vs All","PCX92","Benign","36-45",3,0.18
+2,"PDAC vs All","PCX93","Pancreatitis","56-65",7,0.212
+2,"PDAC vs All","PCX94","Benign","46-55",2,0.02
+2,"PDAC vs All","PCX95","Benign","36-45",9,0.096
+2,"PDAC vs All","PCX96","Benign","36-45",6,0.032
+2,"PDAC vs All","PCX97","Benign","46-55",6,0.06
+2,"PDAC vs All","PCX98","IPMN","66-75",1,0.124
+2,"PDAC vs All","PCX99","Pancreatitis","66-75",1,0.376
+2,"PDAC vs All","PCX100","Pancreatitis","56-65",3,0.104
+2,"PDAC vs All","PCX101","PDAC","46-55",8,0.524
+2,"PDAC vs All","PCX102","Pancreatitis","66-75",8,0.344
+2,"PDAC vs All","PCX103","Pancreatitis","36-45",2,0.172
+2,"PDAC vs All","PCX104","Pancreatitis","36-45",4,0.292
+2,"PDAC vs All","PCX105","Benign","66-75",5,0.388
+2,"PDAC vs All","PCX106","PDAC","66-75",5,0.828
+2,"PDAC vs All","PCX107","Benign","56-65",2,0.056
+2,"PDAC vs All","PCX108","Pancreatitis","66-75",5,0.472
+2,"PDAC vs All","PCX109","Pancreatitis","36-45",7,0.172
+2,"PDAC vs All","PCX110","Benign","66-75",3,0.032
+2,"PDAC vs All","PCX111","Pancreatitis","46-55",6,0.068
+2,"PDAC vs All","PCX112","Pancreatitis","66-75",6,0.228
+2,"PDAC vs All","PCX113","Benign","56-65",2,0.176
+2,"PDAC vs All","PCX114","Pancreatitis","36-45",4,0.128
+2,"PDAC vs All","PCX115","Benign","56-65",2,0.128
+2,"PDAC vs All","PCX116","Benign","56-65",4,0.132
+2,"PDAC vs All","PCX117","Pancreatitis","46-55",9,0.084
+2,"PDAC vs All","PCX118","PDAC","66-75",7,0.4
+2,"PDAC vs All","PCX119","Other Cancer","36-45",9,0.08
+2,"PDAC vs All","PCX120","Pancreatitis","36-45",8,0.156
+2,"PDAC vs All","PCX121","PDAC","56-65",10,0.404
+2,"PDAC vs All","PCX122","Pancreatitis","36-45",7,0.036
+2,"PDAC vs All","PCX123","Other Cancer","66-75",10,0.044
+2,"PDAC vs All","PCX124","Benign","76 or older",7,0.008
+2,"PDAC vs All","PCX125","Pancreatitis","46-55",1,0.212
+2,"PDAC vs All","PCX126","IPMN","35 or younger",9,0.012
+2,"PDAC vs All","PCX127","Pancreatitis","36-45",8,0.124
+2,"PDAC vs All","PCX128","Pancreatitis","56-65",2,0.124
+2,"PDAC vs All","PCX129","Pancreatitis","66-75",10,0.16
+2,"PDAC vs All","PCX130","Pancreatitis","56-65",8,0.172
+2,"PDAC vs All","PCX131","PDAC","66-75",3,0.472
+2,"PDAC vs All","PCX132","IPMN","66-75",10,0.084
+2,"PDAC vs All","PCX133","Pancreatitis","56-65",6,0.112
+2,"PDAC vs All","PCX134","Pancreatitis","46-55",4,0.28
+2,"PDAC vs All","PCX135","Pancreatitis","66-75",10,0.284
+2,"PDAC vs All","PCX136","Benign","56-65",10,0.528
+2,"PDAC vs All","PCX137","Pancreatitis","56-65",1,0.076
+2,"PDAC vs All","PCX138","IPMN","66-75",9,0.128
+2,"PDAC vs All","PCX139","Pancreatitis","56-65",6,0.296
+2,"PDAC vs All","PCX140","Benign","46-55",3,0.112
+2,"PDAC vs All","PCX141","Pancreatitis","56-65",4,0.108
+2,"PDAC vs All","PCX142","Pancreatitis","36-45",6,0.124
+2,"PDAC vs All","PCX143","IPMN","56-65",10,0.076
+2,"PDAC vs All","PCX144","Pancreatitis","36-45",7,0.224
+2,"PDAC vs All","PCX145","PDAC","76 or older",3,0.564
+2,"PDAC vs All","PCX146","PDAC","66-75",1,0.764
+2,"PDAC vs All","PCX147","PDAC","76 or older",6,0.584
+2,"PDAC vs All","PCX148","IPMN","76 or older",4,0.248
+2,"PDAC vs All","PCX149","Pancreatitis","46-55",2,0.06
+2,"PDAC vs All","PCX150","Pancreatitis","56-65",4,0.016
+2,"PDAC vs All","PCX151","Benign","66-75",1,0.012
+2,"PDAC vs All","PCX152","PDAC","66-75",9,0.284
+2,"PDAC vs All","PCX153","Other Cancer","36-45",9,0.024
+2,"PDAC vs All","PCX154","PDAC","56-65",4,0.696
+2,"PDAC vs All","PCX155","Benign","36-45",1,0.064
+3,"PDAC vs All","PCX1","Benign","66-75",5,0.804
+3,"PDAC vs All","PCX2","PDAC","76 or older",9,0.832
+3,"PDAC vs All","PCX3","Other Cancer","66-75",6,0.276
+3,"PDAC vs All","PCX4","PDAC","76 or older",2,0.788
+3,"PDAC vs All","PCX5","PDAC","56-65",6,0.704
+3,"PDAC vs All","PCX6","Benign","66-75",7,0.136
+3,"PDAC vs All","PCX7","Benign","46-55",10,0.248
+3,"PDAC vs All","PCX9","Pancreatitis","36-45",4,0.18
+3,"PDAC vs All","PCX10","Benign","66-75",5,0.384
+3,"PDAC vs All","PCX11","IPMN","76 or older",10,0.296
+3,"PDAC vs All","PCX12","Pancreatitis","46-55",8,0.084
+3,"PDAC vs All","PCX13","Pancreatitis","46-55",4,0.28
+3,"PDAC vs All","PCX14","PDAC","66-75",3,0.444
+3,"PDAC vs All","PCX15","Pancreatitis","56-65",8,0.348
+3,"PDAC vs All","PCX16","IPMN","56-65",7,0.136
+3,"PDAC vs All","PCX17","Pancreatitis","56-65",6,0.008
+3,"PDAC vs All","PCX18","PDAC","66-75",10,0.264
+3,"PDAC vs All","PCX19","Pancreatitis","46-55",9,0.332
+3,"PDAC vs All","PCX20","IPMN","66-75",8,0.228
+3,"PDAC vs All","PCX21","Pancreatitis","46-55",9,0.044
+3,"PDAC vs All","PCX22","Pancreatitis","56-65",3,0.024
+3,"PDAC vs All","PCX23","Pancreatitis","35 or younger",5,0.068
+3,"PDAC vs All","PCX24","Pancreatitis","46-55",3,0
+3,"PDAC vs All","PCX25","Other Cancer","66-75",9,0.164
+3,"PDAC vs All","PCX26","Benign","36-45",5,0.024
+3,"PDAC vs All","PCX27","IPMN","56-65",8,0.016
+3,"PDAC vs All","PCX28","Benign","35 or younger",6,0.016
+3,"PDAC vs All","PCX29","Benign","66-75",5,0.024
+3,"PDAC vs All","PCX30","Pancreatitis","76 or older",2,0.036
+3,"PDAC vs All","PCX31","Benign","66-75",7,0.26
+3,"PDAC vs All","PCX32","PDAC","66-75",7,0.48
+3,"PDAC vs All","PCX33","Other Cancer","56-65",2,0.028
+3,"PDAC vs All","PCX34","PDAC","56-65",3,0.2
+3,"PDAC vs All","PCX35","Pancreatitis","66-75",10,0.036
+3,"PDAC vs All","PCX36","Pancreatitis","66-75",1,0.004
+3,"PDAC vs All","PCX37","Benign","36-45",10,0.004
+3,"PDAC vs All","PCX38","Benign","46-55",9,0.06
+3,"PDAC vs All","PCX39","Benign","66-75",5,0.024
+3,"PDAC vs All","PCX40","Pancreatitis","36-45",9,0.128
+3,"PDAC vs All","PCX41","Benign","66-75",5,0
+3,"PDAC vs All","PCX42","Pancreatitis","56-65",1,0.116
+3,"PDAC vs All","PCX43","Benign","46-55",7,0.372
+3,"PDAC vs All","PCX44","IPMN","66-75",3,0.044
+3,"PDAC vs All","PCX45","Pancreatitis","35 or younger",2,0.008
+3,"PDAC vs All","PCX46","IPMN","66-75",4,0.692
+3,"PDAC vs All","PCX47","Pancreatitis","66-75",4,0.376
+3,"PDAC vs All","PCX48","Pancreatitis","66-75",10,0.048
+3,"PDAC vs All","PCX49","Benign","35 or younger",8,0.008
+3,"PDAC vs All","PCX50","Benign","66-75",3,0.02
+3,"PDAC vs All","PCX51","Benign","35 or younger",9,0.036
+3,"PDAC vs All","PCX52","IPMN","66-75",8,0.016
+3,"PDAC vs All","PCX53","Other Cancer","56-65",7,0.028
+3,"PDAC vs All","PCX54","IPMN","66-75",6,0
+3,"PDAC vs All","PCX55","Pancreatitis","56-65",4,0.284
+3,"PDAC vs All","PCX57","Pancreatitis","76 or older",7,0.044
+3,"PDAC vs All","PCX58","Pancreatitis","46-55",8,0.316
+3,"PDAC vs All","PCX59","Benign","66-75",5,0.24
+3,"PDAC vs All","PCX60","Benign","36-45",4,0.012
+3,"PDAC vs All","PCX61","Other Cancer","46-55",9,0.064
+3,"PDAC vs All","PCX62","Pancreatitis","46-55",10,0.152
+3,"PDAC vs All","PCX63","Pancreatitis","66-75",5,0.192
+3,"PDAC vs All","PCX64","Benign","76 or older",1,0.252
+3,"PDAC vs All","PCX65","Benign","46-55",3,0.004
+3,"PDAC vs All","PCX66","Benign","66-75",2,0.016
+3,"PDAC vs All","PCX67","IPMN","66-75",3,0.076
+3,"PDAC vs All","PCX68","Benign","35 or younger",7,0.04
+3,"PDAC vs All","PCX69","Pancreatitis","66-75",4,0.108
+3,"PDAC vs All","PCX70","Benign","66-75",1,0.144
+3,"PDAC vs All","PCX71","Pancreatitis","36-45",7,0
+3,"PDAC vs All","PCX72","PDAC","76 or older",9,0.588
+3,"PDAC vs All","PCX73","Benign","56-65",6,0.072
+3,"PDAC vs All","PCX74","PDAC","66-75",1,0.876
+3,"PDAC vs All","PCX75","Pancreatitis","35 or younger",7,0.268
+3,"PDAC vs All","PCX76","Other Cancer","35 or younger",10,0.044
+3,"PDAC vs All","PCX77","Benign","56-65",2,0.44
+3,"PDAC vs All","PCX78","Pancreatitis","66-75",3,0.136
+3,"PDAC vs All","PCX79","Benign","66-75",4,0.156
+3,"PDAC vs All","PCX80","Other Cancer","46-55",6,0.14
+3,"PDAC vs All","PCX81","Benign","36-45",1,0.052
+3,"PDAC vs All","PCX82","Pancreatitis","56-65",7,0.284
+3,"PDAC vs All","PCX83","Pancreatitis","66-75",2,0.124
+3,"PDAC vs All","PCX84","Benign","66-75",2,0.144
+3,"PDAC vs All","PCX85","Benign","36-45",1,0.092
+3,"PDAC vs All","PCX86","Pancreatitis","66-75",3,0.316
+3,"PDAC vs All","PCX87","Benign","46-55",3,0.016
+3,"PDAC vs All","PCX88","PDAC","66-75",4,0.74
+3,"PDAC vs All","PCX89","Benign","35 or younger",1,0.244
+3,"PDAC vs All","PCX90","Benign","46-55",8,0.152
+3,"PDAC vs All","PCX91","IPMN","76 or older",2,0.056
+3,"PDAC vs All","PCX92","Benign","36-45",2,0.148
+3,"PDAC vs All","PCX93","Pancreatitis","56-65",9,0.18
+3,"PDAC vs All","PCX94","Benign","46-55",6,0.048
+3,"PDAC vs All","PCX95","Benign","36-45",3,0.088
+3,"PDAC vs All","PCX96","Benign","36-45",6,0.024
+3,"PDAC vs All","PCX97","Benign","46-55",6,0.08
+3,"PDAC vs All","PCX98","IPMN","66-75",5,0.136
+3,"PDAC vs All","PCX99","Pancreatitis","66-75",4,0.352
+3,"PDAC vs All","PCX100","Pancreatitis","56-65",10,0.148
+3,"PDAC vs All","PCX101","PDAC","46-55",8,0.476
+3,"PDAC vs All","PCX102","Pancreatitis","66-75",8,0.268
+3,"PDAC vs All","PCX103","Pancreatitis","36-45",10,0.2
+3,"PDAC vs All","PCX104","Pancreatitis","36-45",6,0.248
+3,"PDAC vs All","PCX105","Benign","66-75",9,0.36
+3,"PDAC vs All","PCX106","PDAC","66-75",8,0.848
+3,"PDAC vs All","PCX107","Benign","56-65",6,0.072
+3,"PDAC vs All","PCX108","Pancreatitis","66-75",8,0.46
+3,"PDAC vs All","PCX109","Pancreatitis","36-45",7,0.172
+3,"PDAC vs All","PCX110","Benign","66-75",3,0.048
+3,"PDAC vs All","PCX111","Pancreatitis","46-55",9,0.096
+3,"PDAC vs All","PCX112","Pancreatitis","66-75",9,0.192
+3,"PDAC vs All","PCX113","Benign","56-65",8,0.136
+3,"PDAC vs All","PCX114","Pancreatitis","36-45",3,0.156
+3,"PDAC vs All","PCX115","Benign","56-65",4,0.208
+3,"PDAC vs All","PCX116","Benign","56-65",6,0.14
+3,"PDAC vs All","PCX117","Pancreatitis","46-55",1,0.06
+3,"PDAC vs All","PCX118","PDAC","66-75",2,0.42
+3,"PDAC vs All","PCX119","Other Cancer","36-45",2,0.096
+3,"PDAC vs All","PCX120","Pancreatitis","36-45",3,0.112
+3,"PDAC vs All","PCX121","PDAC","56-65",5,0.448
+3,"PDAC vs All","PCX122","Pancreatitis","36-45",7,0.028
+3,"PDAC vs All","PCX123","Other Cancer","66-75",2,0.064
+3,"PDAC vs All","PCX124","Benign","76 or older",5,0.008
+3,"PDAC vs All","PCX125","Pancreatitis","46-55",5,0.128
+3,"PDAC vs All","PCX126","IPMN","35 or younger",4,0
+3,"PDAC vs All","PCX127","Pancreatitis","36-45",2,0.176
+3,"PDAC vs All","PCX128","Pancreatitis","56-65",1,0.124
+3,"PDAC vs All","PCX129","Pancreatitis","66-75",3,0.156
+3,"PDAC vs All","PCX130","Pancreatitis","56-65",10,0.184
+3,"PDAC vs All","PCX131","PDAC","66-75",10,0.472
+3,"PDAC vs All","PCX132","IPMN","66-75",8,0.124
+3,"PDAC vs All","PCX133","Pancreatitis","56-65",4,0.128
+3,"PDAC vs All","PCX134","Pancreatitis","46-55",1,0.284
+3,"PDAC vs All","PCX135","Pancreatitis","66-75",10,0.252
+3,"PDAC vs All","PCX136","Benign","56-65",1,0.516
+3,"PDAC vs All","PCX137","Pancreatitis","56-65",2,0.084
+3,"PDAC vs All","PCX138","IPMN","66-75",7,0.172
+3,"PDAC vs All","PCX139","Pancreatitis","56-65",9,0.224
+3,"PDAC vs All","PCX140","Benign","46-55",1,0.156
+3,"PDAC vs All","PCX141","Pancreatitis","56-65",4,0.1
+3,"PDAC vs All","PCX142","Pancreatitis","36-45",6,0.144
+3,"PDAC vs All","PCX143","IPMN","56-65",10,0.06
+3,"PDAC vs All","PCX144","Pancreatitis","36-45",1,0.248
+3,"PDAC vs All","PCX145","PDAC","76 or older",1,0.564
+3,"PDAC vs All","PCX146","PDAC","66-75",4,0.832
+3,"PDAC vs All","PCX147","PDAC","76 or older",6,0.556
+3,"PDAC vs All","PCX148","IPMN","76 or older",1,0.188
+3,"PDAC vs All","PCX149","Pancreatitis","46-55",10,0.056
+3,"PDAC vs All","PCX150","Pancreatitis","56-65",8,0.016
+3,"PDAC vs All","PCX151","Benign","66-75",5,0.008
+3,"PDAC vs All","PCX152","PDAC","66-75",7,0.276
+3,"PDAC vs All","PCX153","Other Cancer","36-45",9,0.028
+3,"PDAC vs All","PCX154","PDAC","56-65",5,0.716
+3,"PDAC vs All","PCX155","Benign","36-45",2,0.052
+4,"PDAC vs All","PCX1","Benign","66-75",5,0.776
+4,"PDAC vs All","PCX2","PDAC","76 or older",9,0.788
+4,"PDAC vs All","PCX3","Other Cancer","66-75",1,0.332
+4,"PDAC vs All","PCX4","PDAC","76 or older",8,0.832
+4,"PDAC vs All","PCX5","PDAC","56-65",7,0.708
+4,"PDAC vs All","PCX6","Benign","66-75",3,0.164
+4,"PDAC vs All","PCX7","Benign","46-55",1,0.224
+4,"PDAC vs All","PCX9","Pancreatitis","36-45",5,0.132
+4,"PDAC vs All","PCX10","Benign","66-75",8,0.372
+4,"PDAC vs All","PCX11","IPMN","76 or older",7,0.328
+4,"PDAC vs All","PCX12","Pancreatitis","46-55",8,0.14
+4,"PDAC vs All","PCX13","Pancreatitis","46-55",2,0.224
+4,"PDAC vs All","PCX14","PDAC","66-75",8,0.448
+4,"PDAC vs All","PCX15","Pancreatitis","56-65",6,0.332
+4,"PDAC vs All","PCX16","IPMN","56-65",10,0.148
+4,"PDAC vs All","PCX17","Pancreatitis","56-65",2,0.032
+4,"PDAC vs All","PCX18","PDAC","66-75",10,0.244
+4,"PDAC vs All","PCX19","Pancreatitis","46-55",2,0.308
+4,"PDAC vs All","PCX20","IPMN","66-75",2,0.228
+4,"PDAC vs All","PCX21","Pancreatitis","46-55",4,0.016
+4,"PDAC vs All","PCX22","Pancreatitis","56-65",1,0.016
+4,"PDAC vs All","PCX23","Pancreatitis","35 or younger",4,0.06
+4,"PDAC vs All","PCX24","Pancreatitis","46-55",7,0
+4,"PDAC vs All","PCX25","Other Cancer","66-75",5,0.18
+4,"PDAC vs All","PCX26","Benign","36-45",7,0.024
+4,"PDAC vs All","PCX27","IPMN","56-65",9,0.02
+4,"PDAC vs All","PCX28","Benign","35 or younger",8,0.016
+4,"PDAC vs All","PCX29","Benign","66-75",2,0.016
+4,"PDAC vs All","PCX30","Pancreatitis","76 or older",1,0.044
+4,"PDAC vs All","PCX31","Benign","66-75",10,0.276
+4,"PDAC vs All","PCX32","PDAC","66-75",2,0.48
+4,"PDAC vs All","PCX33","Other Cancer","56-65",2,0.048
+4,"PDAC vs All","PCX34","PDAC","56-65",4,0.16
+4,"PDAC vs All","PCX35","Pancreatitis","66-75",7,0.068
+4,"PDAC vs All","PCX36","Pancreatitis","66-75",4,0.004
+4,"PDAC vs All","PCX37","Benign","36-45",9,0
+4,"PDAC vs All","PCX38","Benign","46-55",5,0.048
+4,"PDAC vs All","PCX39","Benign","66-75",2,0.04
+4,"PDAC vs All","PCX40","Pancreatitis","36-45",5,0.136
+4,"PDAC vs All","PCX41","Benign","66-75",4,0.008
+4,"PDAC vs All","PCX42","Pancreatitis","56-65",9,0.116
+4,"PDAC vs All","PCX43","Benign","46-55",4,0.312
+4,"PDAC vs All","PCX44","IPMN","66-75",3,0.104
+4,"PDAC vs All","PCX45","Pancreatitis","35 or younger",10,0.008
+4,"PDAC vs All","PCX46","IPMN","66-75",4,0.652
+4,"PDAC vs All","PCX47","Pancreatitis","66-75",1,0.32
+4,"PDAC vs All","PCX48","Pancreatitis","66-75",2,0.092
+4,"PDAC vs All","PCX49","Benign","35 or younger",5,0.004
+4,"PDAC vs All","PCX50","Benign","66-75",1,0.036
+4,"PDAC vs All","PCX51","Benign","35 or younger",9,0.028
+4,"PDAC vs All","PCX52","IPMN","66-75",9,0.028
+4,"PDAC vs All","PCX53","Other Cancer","56-65",8,0.02
+4,"PDAC vs All","PCX54","IPMN","66-75",3,0.008
+4,"PDAC vs All","PCX55","Pancreatitis","56-65",7,0.192
+4,"PDAC vs All","PCX57","Pancreatitis","76 or older",10,0.024
+4,"PDAC vs All","PCX58","Pancreatitis","46-55",6,0.332
+4,"PDAC vs All","PCX59","Benign","66-75",9,0.24
+4,"PDAC vs All","PCX60","Benign","36-45",1,0.016
+4,"PDAC vs All","PCX61","Other Cancer","46-55",5,0.12
+4,"PDAC vs All","PCX62","Pancreatitis","46-55",10,0.164
+4,"PDAC vs All","PCX63","Pancreatitis","66-75",4,0.2
+4,"PDAC vs All","PCX64","Benign","76 or older",8,0.264
+4,"PDAC vs All","PCX65","Benign","46-55",2,0.012
+4,"PDAC vs All","PCX66","Benign","66-75",2,0.02
+4,"PDAC vs All","PCX67","IPMN","66-75",4,0.092
+4,"PDAC vs All","PCX68","Benign","35 or younger",4,0.008
+4,"PDAC vs All","PCX69","Pancreatitis","66-75",3,0.096
+4,"PDAC vs All","PCX70","Benign","66-75",3,0.18
+4,"PDAC vs All","PCX71","Pancreatitis","36-45",3,0.012
+4,"PDAC vs All","PCX72","PDAC","76 or older",1,0.604
+4,"PDAC vs All","PCX73","Benign","56-65",1,0.08
+4,"PDAC vs All","PCX74","PDAC","66-75",10,0.852
+4,"PDAC vs All","PCX75","Pancreatitis","35 or younger",6,0.272
+4,"PDAC vs All","PCX76","Other Cancer","35 or younger",7,0.048
+4,"PDAC vs All","PCX77","Benign","56-65",8,0.396
+4,"PDAC vs All","PCX78","Pancreatitis","66-75",3,0.2
+4,"PDAC vs All","PCX79","Benign","66-75",3,0.16
+4,"PDAC vs All","PCX80","Other Cancer","46-55",7,0.16
+4,"PDAC vs All","PCX81","Benign","36-45",9,0.052
+4,"PDAC vs All","PCX82","Pancreatitis","56-65",10,0.312
+4,"PDAC vs All","PCX83","Pancreatitis","66-75",3,0.192
+4,"PDAC vs All","PCX84","Benign","66-75",5,0.124
+4,"PDAC vs All","PCX85","Benign","36-45",5,0.068
+4,"PDAC vs All","PCX86","Pancreatitis","66-75",4,0.352
+4,"PDAC vs All","PCX87","Benign","46-55",2,0.044
+4,"PDAC vs All","PCX88","PDAC","66-75",3,0.848
+4,"PDAC vs All","PCX89","Benign","35 or younger",8,0.164
+4,"PDAC vs All","PCX90","Benign","46-55",3,0.144
+4,"PDAC vs All","PCX91","IPMN","76 or older",10,0.088
+4,"PDAC vs All","PCX92","Benign","36-45",8,0.18
+4,"PDAC vs All","PCX93","Pancreatitis","56-65",7,0.268
+4,"PDAC vs All","PCX94","Benign","46-55",3,0.08
+4,"PDAC vs All","PCX95","Benign","36-45",9,0.096
+4,"PDAC vs All","PCX96","Benign","36-45",4,0.02
+4,"PDAC vs All","PCX97","Benign","46-55",10,0.044
+4,"PDAC vs All","PCX98","IPMN","66-75",2,0.144
+4,"PDAC vs All","PCX99","Pancreatitis","66-75",9,0.344
+4,"PDAC vs All","PCX100","Pancreatitis","56-65",6,0.108
+4,"PDAC vs All","PCX101","PDAC","46-55",5,0.592
+4,"PDAC vs All","PCX102","Pancreatitis","66-75",4,0.352
+4,"PDAC vs All","PCX103","Pancreatitis","36-45",8,0.144
+4,"PDAC vs All","PCX104","Pancreatitis","36-45",5,0.232
+4,"PDAC vs All","PCX105","Benign","66-75",5,0.384
+4,"PDAC vs All","PCX106","PDAC","66-75",2,0.812
+4,"PDAC vs All","PCX107","Benign","56-65",6,0.036
+4,"PDAC vs All","PCX108","Pancreatitis","66-75",7,0.472
+4,"PDAC vs All","PCX109","Pancreatitis","36-45",9,0.184
+4,"PDAC vs All","PCX110","Benign","66-75",9,0.056
+4,"PDAC vs All","PCX111","Pancreatitis","46-55",4,0.116
+4,"PDAC vs All","PCX112","Pancreatitis","66-75",8,0.268
+4,"PDAC vs All","PCX113","Benign","56-65",8,0.152
+4,"PDAC vs All","PCX114","Pancreatitis","36-45",1,0.128
+4,"PDAC vs All","PCX115","Benign","56-65",8,0.148
+4,"PDAC vs All","PCX116","Benign","56-65",5,0.156
+4,"PDAC vs All","PCX117","Pancreatitis","46-55",1,0.104
+4,"PDAC vs All","PCX118","PDAC","66-75",9,0.388
+4,"PDAC vs All","PCX119","Other Cancer","36-45",3,0.112
+4,"PDAC vs All","PCX120","Pancreatitis","36-45",6,0.148
+4,"PDAC vs All","PCX121","PDAC","56-65",3,0.468
+4,"PDAC vs All","PCX122","Pancreatitis","36-45",10,0.04
+4,"PDAC vs All","PCX123","Other Cancer","66-75",9,0.1
+4,"PDAC vs All","PCX124","Benign","76 or older",9,0.008
+4,"PDAC vs All","PCX125","Pancreatitis","46-55",2,0.18
+4,"PDAC vs All","PCX126","IPMN","35 or younger",5,0.008
+4,"PDAC vs All","PCX127","Pancreatitis","36-45",1,0.152
+4,"PDAC vs All","PCX128","Pancreatitis","56-65",7,0.112
+4,"PDAC vs All","PCX129","Pancreatitis","66-75",10,0.152
+4,"PDAC vs All","PCX130","Pancreatitis","56-65",1,0.168
+4,"PDAC vs All","PCX131","PDAC","66-75",6,0.416
+4,"PDAC vs All","PCX132","IPMN","66-75",10,0.104
+4,"PDAC vs All","PCX133","Pancreatitis","56-65",1,0.052
+4,"PDAC vs All","PCX134","Pancreatitis","46-55",7,0.236
+4,"PDAC vs All","PCX135","Pancreatitis","66-75",10,0.252
+4,"PDAC vs All","PCX136","Benign","56-65",1,0.504
+4,"PDAC vs All","PCX137","Pancreatitis","56-65",6,0.068
+4,"PDAC vs All","PCX138","IPMN","66-75",7,0.124
+4,"PDAC vs All","PCX139","Pancreatitis","56-65",2,0.268
+4,"PDAC vs All","PCX140","Benign","46-55",6,0.112
+4,"PDAC vs All","PCX141","Pancreatitis","56-65",6,0.1
+4,"PDAC vs All","PCX142","Pancreatitis","36-45",10,0.096
+4,"PDAC vs All","PCX143","IPMN","56-65",8,0.064
+4,"PDAC vs All","PCX144","Pancreatitis","36-45",6,0.232
+4,"PDAC vs All","PCX145","PDAC","76 or older",4,0.492
+4,"PDAC vs All","PCX146","PDAC","66-75",5,0.868
+4,"PDAC vs All","PCX147","PDAC","76 or older",7,0.612
+4,"PDAC vs All","PCX148","IPMN","76 or older",3,0.236
+4,"PDAC vs All","PCX149","Pancreatitis","46-55",6,0.084
+4,"PDAC vs All","PCX150","Pancreatitis","56-65",6,0.02
+4,"PDAC vs All","PCX151","Benign","66-75",7,0.008
+4,"PDAC vs All","PCX152","PDAC","66-75",6,0.348
+4,"PDAC vs All","PCX153","Other Cancer","36-45",3,0.02
+4,"PDAC vs All","PCX154","PDAC","56-65",1,0.772
+4,"PDAC vs All","PCX155","Benign","36-45",6,0.048
+5,"PDAC vs All","PCX1","Benign","66-75",6,0.684
+5,"PDAC vs All","PCX2","PDAC","76 or older",7,0.832
+5,"PDAC vs All","PCX3","Other Cancer","66-75",7,0.3
+5,"PDAC vs All","PCX4","PDAC","76 or older",9,0.756
+5,"PDAC vs All","PCX5","PDAC","56-65",9,0.76
+5,"PDAC vs All","PCX6","Benign","66-75",1,0.196
+5,"PDAC vs All","PCX7","Benign","46-55",1,0.26
+5,"PDAC vs All","PCX9","Pancreatitis","36-45",1,0.12
+5,"PDAC vs All","PCX10","Benign","66-75",9,0.384
+5,"PDAC vs All","PCX11","IPMN","76 or older",9,0.404
+5,"PDAC vs All","PCX12","Pancreatitis","46-55",3,0.132
+5,"PDAC vs All","PCX13","Pancreatitis","46-55",8,0.188
+5,"PDAC vs All","PCX14","PDAC","66-75",4,0.38
+5,"PDAC vs All","PCX15","Pancreatitis","56-65",8,0.36
+5,"PDAC vs All","PCX16","IPMN","56-65",7,0.128
+5,"PDAC vs All","PCX17","Pancreatitis","56-65",3,0.024
+5,"PDAC vs All","PCX18","PDAC","66-75",8,0.248
+5,"PDAC vs All","PCX19","Pancreatitis","46-55",6,0.24
+5,"PDAC vs All","PCX20","IPMN","66-75",6,0.224
+5,"PDAC vs All","PCX21","Pancreatitis","46-55",6,0.036
+5,"PDAC vs All","PCX22","Pancreatitis","56-65",1,0.024
+5,"PDAC vs All","PCX23","Pancreatitis","35 or younger",7,0.048
+5,"PDAC vs All","PCX24","Pancreatitis","46-55",3,0
+5,"PDAC vs All","PCX25","Other Cancer","66-75",6,0.148
+5,"PDAC vs All","PCX26","Benign","36-45",2,0.016
+5,"PDAC vs All","PCX27","IPMN","56-65",4,0.012
+5,"PDAC vs All","PCX28","Benign","35 or younger",5,0.004
+5,"PDAC vs All","PCX29","Benign","66-75",10,0.008
+5,"PDAC vs All","PCX30","Pancreatitis","76 or older",1,0.048
+5,"PDAC vs All","PCX31","Benign","66-75",4,0.148
+5,"PDAC vs All","PCX32","PDAC","66-75",7,0.452
+5,"PDAC vs All","PCX33","Other Cancer","56-65",6,0.028
+5,"PDAC vs All","PCX34","PDAC","56-65",5,0.188
+5,"PDAC vs All","PCX35","Pancreatitis","66-75",4,0.076
+5,"PDAC vs All","PCX36","Pancreatitis","66-75",3,0.004
+5,"PDAC vs All","PCX37","Benign","36-45",9,0.02
+5,"PDAC vs All","PCX38","Benign","46-55",3,0.016
+5,"PDAC vs All","PCX39","Benign","66-75",9,0.036
+5,"PDAC vs All","PCX40","Pancreatitis","36-45",6,0.072
+5,"PDAC vs All","PCX41","Benign","66-75",8,0
+5,"PDAC vs All","PCX42","Pancreatitis","56-65",10,0.168
+5,"PDAC vs All","PCX43","Benign","46-55",4,0.312
+5,"PDAC vs All","PCX44","IPMN","66-75",5,0.052
+5,"PDAC vs All","PCX45","Pancreatitis","35 or younger",10,0.004
+5,"PDAC vs All","PCX46","IPMN","66-75",2,0.584
+5,"PDAC vs All","PCX47","Pancreatitis","66-75",8,0.268
+5,"PDAC vs All","PCX48","Pancreatitis","66-75",4,0.096
+5,"PDAC vs All","PCX49","Benign","35 or younger",2,0.012
+5,"PDAC vs All","PCX50","Benign","66-75",10,0.052
+5,"PDAC vs All","PCX51","Benign","35 or younger",1,0.032
+5,"PDAC vs All","PCX52","IPMN","66-75",5,0.028
+5,"PDAC vs All","PCX53","Other Cancer","56-65",10,0.032
+5,"PDAC vs All","PCX54","IPMN","66-75",1,0.008
+5,"PDAC vs All","PCX55","Pancreatitis","56-65",2,0.22
+5,"PDAC vs All","PCX57","Pancreatitis","76 or older",10,0.032
+5,"PDAC vs All","PCX58","Pancreatitis","46-55",10,0.388
+5,"PDAC vs All","PCX59","Benign","66-75",10,0.232
+5,"PDAC vs All","PCX60","Benign","36-45",6,0.02
+5,"PDAC vs All","PCX61","Other Cancer","46-55",5,0.064
+5,"PDAC vs All","PCX62","Pancreatitis","46-55",1,0.14
+5,"PDAC vs All","PCX63","Pancreatitis","66-75",10,0.148
+5,"PDAC vs All","PCX64","Benign","76 or older",5,0.256
+5,"PDAC vs All","PCX65","Benign","46-55",3,0.004
+5,"PDAC vs All","PCX66","Benign","66-75",1,0.004
+5,"PDAC vs All","PCX67","IPMN","66-75",9,0.112
+5,"PDAC vs All","PCX68","Benign","35 or younger",4,0.008
+5,"PDAC vs All","PCX69","Pancreatitis","66-75",6,0.092
+5,"PDAC vs All","PCX70","Benign","66-75",8,0.16
+5,"PDAC vs All","PCX71","Pancreatitis","36-45",7,0.008
+5,"PDAC vs All","PCX72","PDAC","76 or older",2,0.616
+5,"PDAC vs All","PCX73","Benign","56-65",5,0.068
+5,"PDAC vs All","PCX74","PDAC","66-75",5,0.872
+5,"PDAC vs All","PCX75","Pancreatitis","35 or younger",7,0.288
+5,"PDAC vs All","PCX76","Other Cancer","35 or younger",10,0.032
+5,"PDAC vs All","PCX77","Benign","56-65",5,0.372
+5,"PDAC vs All","PCX78","Pancreatitis","66-75",2,0.168
+5,"PDAC vs All","PCX79","Benign","66-75",10,0.172
+5,"PDAC vs All","PCX80","Other Cancer","46-55",8,0.152
+5,"PDAC vs All","PCX81","Benign","36-45",4,0.092
+5,"PDAC vs All","PCX82","Pancreatitis","56-65",1,0.308
+5,"PDAC vs All","PCX83","Pancreatitis","66-75",9,0.124
+5,"PDAC vs All","PCX84","Benign","66-75",7,0.144
+5,"PDAC vs All","PCX85","Benign","36-45",6,0.072
+5,"PDAC vs All","PCX86","Pancreatitis","66-75",9,0.316
+5,"PDAC vs All","PCX87","Benign","46-55",3,0.032
+5,"PDAC vs All","PCX88","PDAC","66-75",4,0.788
+5,"PDAC vs All","PCX89","Benign","35 or younger",7,0.176
+5,"PDAC vs All","PCX90","Benign","46-55",7,0.144
+5,"PDAC vs All","PCX91","IPMN","76 or older",4,0.076
+5,"PDAC vs All","PCX92","Benign","36-45",4,0.208
+5,"PDAC vs All","PCX93","Pancreatitis","56-65",10,0.228
+5,"PDAC vs All","PCX94","Benign","46-55",9,0.072
+5,"PDAC vs All","PCX95","Benign","36-45",2,0.096
+5,"PDAC vs All","PCX96","Benign","36-45",10,0.02
+5,"PDAC vs All","PCX97","Benign","46-55",9,0.044
+5,"PDAC vs All","PCX98","IPMN","66-75",1,0.104
+5,"PDAC vs All","PCX99","Pancreatitis","66-75",4,0.316
+5,"PDAC vs All","PCX100","Pancreatitis","56-65",8,0.128
+5,"PDAC vs All","PCX101","PDAC","46-55",6,0.504
+5,"PDAC vs All","PCX102","Pancreatitis","66-75",6,0.248
+5,"PDAC vs All","PCX103","Pancreatitis","36-45",2,0.164
+5,"PDAC vs All","PCX104","Pancreatitis","36-45",5,0.28
+5,"PDAC vs All","PCX105","Benign","66-75",6,0.32
+5,"PDAC vs All","PCX106","PDAC","66-75",6,0.824
+5,"PDAC vs All","PCX107","Benign","56-65",9,0.068
+5,"PDAC vs All","PCX108","Pancreatitis","66-75",9,0.468
+5,"PDAC vs All","PCX109","Pancreatitis","36-45",5,0.168
+5,"PDAC vs All","PCX110","Benign","66-75",1,0.064
+5,"PDAC vs All","PCX111","Pancreatitis","46-55",3,0.112
+5,"PDAC vs All","PCX112","Pancreatitis","66-75",3,0.216
+5,"PDAC vs All","PCX113","Benign","56-65",8,0.14
+5,"PDAC vs All","PCX114","Pancreatitis","36-45",2,0.136
+5,"PDAC vs All","PCX115","Benign","56-65",3,0.156
+5,"PDAC vs All","PCX116","Benign","56-65",1,0.14
+5,"PDAC vs All","PCX117","Pancreatitis","46-55",7,0.068
+5,"PDAC vs All","PCX118","PDAC","66-75",3,0.388
+5,"PDAC vs All","PCX119","Other Cancer","36-45",8,0.112
+5,"PDAC vs All","PCX120","Pancreatitis","36-45",2,0.2
+5,"PDAC vs All","PCX121","PDAC","56-65",8,0.368
+5,"PDAC vs All","PCX122","Pancreatitis","36-45",8,0.044
+5,"PDAC vs All","PCX123","Other Cancer","66-75",4,0.096
+5,"PDAC vs All","PCX124","Benign","76 or older",4,0.008
+5,"PDAC vs All","PCX125","Pancreatitis","46-55",3,0.196
+5,"PDAC vs All","PCX126","IPMN","35 or younger",5,0.008
+5,"PDAC vs All","PCX127","Pancreatitis","36-45",3,0.136
+5,"PDAC vs All","PCX128","Pancreatitis","56-65",7,0.156
+5,"PDAC vs All","PCX129","Pancreatitis","66-75",3,0.144
+5,"PDAC vs All","PCX130","Pancreatitis","56-65",7,0.172
+5,"PDAC vs All","PCX131","PDAC","66-75",3,0.4
+5,"PDAC vs All","PCX132","IPMN","66-75",9,0.128
+5,"PDAC vs All","PCX133","Pancreatitis","56-65",2,0.068
+5,"PDAC vs All","PCX134","Pancreatitis","46-55",5,0.28
+5,"PDAC vs All","PCX135","Pancreatitis","66-75",5,0.24
+5,"PDAC vs All","PCX136","Benign","56-65",7,0.452
+5,"PDAC vs All","PCX137","Pancreatitis","56-65",2,0.088
+5,"PDAC vs All","PCX138","IPMN","66-75",8,0.172
+5,"PDAC vs All","PCX139","Pancreatitis","56-65",6,0.212
+5,"PDAC vs All","PCX140","Benign","46-55",2,0.148
+5,"PDAC vs All","PCX141","Pancreatitis","56-65",4,0.092
+5,"PDAC vs All","PCX142","Pancreatitis","36-45",3,0.148
+5,"PDAC vs All","PCX143","IPMN","56-65",8,0.024
+5,"PDAC vs All","PCX144","Pancreatitis","36-45",9,0.24
+5,"PDAC vs All","PCX145","PDAC","76 or older",1,0.628
+5,"PDAC vs All","PCX146","PDAC","66-75",1,0.82
+5,"PDAC vs All","PCX147","PDAC","76 or older",2,0.616
+5,"PDAC vs All","PCX148","IPMN","76 or older",7,0.196
+5,"PDAC vs All","PCX149","Pancreatitis","46-55",8,0.064
+5,"PDAC vs All","PCX150","Pancreatitis","56-65",2,0.008
+5,"PDAC vs All","PCX151","Benign","66-75",1,0.016
+5,"PDAC vs All","PCX152","PDAC","66-75",10,0.368
+5,"PDAC vs All","PCX153","Other Cancer","36-45",5,0.048
+5,"PDAC vs All","PCX154","PDAC","56-65",10,0.724
+5,"PDAC vs All","PCX155","Benign","36-45",2,0.06

@@ -1,0 +1,12 @@
+"Experiment","Group","N","Median_PDAC_score","Q1","Q3"
+"PDAC vs Benign","Benign",48,0.124,0.066,0.261
+"PDAC vs Benign","PDAC",20,0.666,0.546,0.76
+"PDAC vs Non-Cancer","Benign",48,0.098,0.028,0.221
+"PDAC vs Non-Cancer","Pancreatitis",59,0.152,0.086,0.27
+"PDAC vs Non-Cancer","IPMN",16,0.11,0.046,0.152
+"PDAC vs Non-Cancer","PDAC",20,0.592,0.478,0.805
+"PDAC vs All","Benign",48,0.072,0.02,0.173
+"PDAC vs All","Pancreatitis",59,0.144,0.07,0.224
+"PDAC vs All","IPMN",16,0.108,0.027,0.178
+"PDAC vs All","PDAC",20,0.616,0.386,0.767
+"PDAC vs All","Other Cancer",10,0.08,0.036,0.139
