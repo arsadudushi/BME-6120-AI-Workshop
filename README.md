@@ -25,7 +25,7 @@ itself: you cannot push to it.
 ## Status
 
 Draft. The dev container was test-built on Nov 16, 2026, and all four agent CLIs installed.
-`requirements.txt` was added on Nov 18 and test-installed on Python 3.12. Still to add: R.
+`requirements.txt` was added on Nov 18 and test-installed on Python 3.12.
 
 ## Moore et al. 2025 Figure 3 reproduction
 
@@ -57,3 +57,23 @@ include the differences from the authors' published Figure 3.
 
 `data/`, `external/`, and the separately cloned `moore2025/` repository are gitignored. The
 authors' existing figure files were backed up to `external/author_Figures_backup/`.
+
+## Moore et al. 2025 Figure 4 reproduction
+
+After running the Figure 3 workflow above, run:
+
+```bash
+Rscript scripts/fig4_classifier.R
+```
+
+This reuses the saved 29-gene signature and normalized matrix. It uses the authors' diagnosis
+groupings, random-forest settings, cross-validation function and fold-wise SMOTE helper, with
+seed 5 checked against the authors' implementation and seeds 1–5 reported for variability.
+The script writes Figures 4a, overall ROC, and age-bin ROC under `figures/`; per-sample scores,
+seed-level AUCs, group summaries, and `sessionInfo()` are saved under `results/`. See
+`results/fig4_comparison.md` for the published comparison and age-bin AUCs. Public metadata omit
+sex, so the sex-stratified analysis is not reproduced; public age bins also differ from the
+paper's individual-age cutoff.
+
+`notebooks/reproduction.ipynb` displays the saved Figure 3 and Figure 4 outputs and comparison
+reports without rerunning the R analyses.
