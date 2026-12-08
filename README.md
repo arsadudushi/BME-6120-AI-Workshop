@@ -77,3 +77,7 @@ paper's individual-age cutoff.
 
 `notebooks/reproduction.ipynb` displays the saved Figure 3 and Figure 4 outputs and comparison
 reports without rerunning the R analyses.
+
+To assemble the numbered, captioned panels into a figures page, run
+`Rscript scripts/make_figure_page.R`; it writes `report/figures_page.pdf` and
+`report/figures_page.png`.

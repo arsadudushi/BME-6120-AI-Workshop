@@ -307,6 +307,7 @@ proportion_plot <- ggplot2::ggplot(
     axis.text.x = ggplot2::element_text(angle = 35, hjust = 1),
     panel.grid.minor = ggplot2::element_blank(),
     panel.grid.major.x = ggplot2::element_blank(),
+    panel.spacing.y = grid::unit(0.2, "in"),
     strip.text.y = ggplot2::element_text(angle = 0)
   )
 
