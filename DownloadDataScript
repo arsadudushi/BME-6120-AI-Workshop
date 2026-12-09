@@ -1,0 +1,16 @@
+mkdir -p moore2025_extended_analysis && cd moore2025_extended_analysis
+git clone --depth 1 https://github.com/ohsu-cedar-comp-hub/2024_ngolab_cfRNA.git
+cd 2024_ngolab_cfRNA
+du -sh --exclude=.git .
+cp -r Figures Figures_authors          # keep the authors' figures before anything is overwritten
+
+# Fix the one wrong path: put the atlas where main_script.R expects it
+gunzip -c Analysis_Scripts/Tissue_RNA_Atlas.csv.gz > Tissue_RNA_Atlas.csv
+
+# R packages the scripts load
+Rscript -e 'install.packages(c("MASS","pROC","e1071","umap","tidyverse","randomForest","ggsci","ggpubr","vegan","tableone","survminer","survival","smotefamily","pheatmap","magick","RColorBrewer","HGNChelper","BiocManager"), repos="https://cloud.r-project.org")'
+Rscript -e 'BiocManager::install(c("edgeR","ComplexHeatmap"), update=FALSE)'
+
+# Run, and keep the log. Expect it to stop at the first step that needs patient sex.
+cd Analysis_Scripts
+time Rscript -e 'source("main_script.R"); writeLines(capture.output(sessionInfo()), "../sessionInfo.txt")' 2>&1 | tee ../main_script.log
